@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:29:37+00:00",
+ "updated": "2026-11-30T20:24:45+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -15,7 +15,13 @@
    "src": [
     {
      "url": "https://x.com/G2League/status/2127460581867151739",
-     "label": "G2's X Post",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/G2League/status/2127472586154254625",
+     "label": "G2 Esports' X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -35,7 +41,13 @@
    "src": [
     {
      "url": "https://x.com/G2League/status/2127460581867151739",
-     "label": "G2's X Post",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/G2League/status/2127472586154254625",
+     "label": "G2 Esports' X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -55,13 +67,71 @@
    "src": [
     {
      "url": "https://x.com/G2League/status/2127460581867151739",
-     "label": "G2's X Post",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/G2League/status/2127472586154254625",
+     "label": "G2 Esports' X Post",
      "domain": "x.com",
      "sheep": false
     }
    ],
    "from": "Shifters",
    "fromTeam": "SHFT"
+  },
+  {
+   "date": "2026-11-30",
+   "player": "Duffman",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "move",
+   "team": "G2",
+   "teamName": "G2 Esports",
+   "src": [
+    {
+     "url": "https://x.com/G2League/status/2127460581867151739",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/G2League/status/2127472586154254625",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "SK Gaming",
+   "fromTeam": "SK"
+  },
+  {
+   "date": "2026-11-30",
+   "player": "Pad",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "move",
+   "team": "G2",
+   "teamName": "G2 Esports",
+   "src": [
+    {
+     "url": "https://x.com/G2League/status/2127460581867151739",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/G2League/status/2127472586154254625",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Team Vitality",
+   "fromTeam": "VIT"
   },
   {
    "date": "2026-11-30",
@@ -75,7 +145,13 @@
    "src": [
     {
      "url": "https://x.com/G2League/status/2127460581867151739",
-     "label": "G2's X Post",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/G2League/status/2127472586154254625",
+     "label": "G2 Esports' X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -509,24 +585,6 @@
    ]
   },
   {
-   "date": "2026-11-16",
-   "player": "Duffman",
-   "role": "Assistant Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "SK",
-   "teamName": "SK Gaming",
-   "src": [
-    {
-     "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
-     "label": "SK Gaming's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
    "date": "2026-11-14",
    "player": "Oscarinin",
    "role": "Top",
@@ -707,30 +765,6 @@
     }
    ],
    "from": "Team Heretics Academy"
-  },
-  {
-   "date": "2026-11-09",
-   "player": "Pad",
-   "role": "Head Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
   },
   {
    "date": "2026-11-09",
@@ -1003,6 +1037,21 @@
   }
  ],
  "rumors": [
+  {
+   "date": "2026-11-30",
+   "player": "Memento",
+   "from": "G2 Esports",
+   "fromTeam": "G2",
+   "to": "Fnatic",
+   "toTeam": "FNC",
+   "role": "Head Coach",
+   "status": "rumor",
+   "stay": false,
+   "site": "Sheep Esports",
+   "authors": "Marian \"Eros\" Stoica",
+   "url": "https://www.sheepesports.com/en/articles/sources-memento-set-to-join-fnatic-as-head-coach-in-the-lec/en",
+   "sheep": true
+  },
   {
    "date": "2026-11-24",
    "player": "Daglas",
