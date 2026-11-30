@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:23:55+00:00",
+ "updated": "2026-11-30T00:47:40+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -562,24 +562,6 @@
   },
   {
    "date": "2026-11-13",
-   "player": "ISMA",
-   "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "GX",
-   "teamName": "GIANTX",
-   "src": [
-    {
-     "url": "https://x.com/GIANTXLeague/status/2121272083938255069",
-     "label": "GIANTX's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-13",
    "player": "Noah",
    "role": "Bot",
    "staff": false,
@@ -596,6 +578,24 @@
     }
    ],
    "to": "BNK FEARX"
+  },
+  {
+   "date": "2026-11-13",
+   "player": "Lot",
+   "role": "Top",
+   "staff": false,
+   "status": "inactive",
+   "kind": "leave",
+   "team": "GX",
+   "teamName": "GIANTX",
+   "src": [
+    {
+     "url": "https://x.com/GIANTXLeague/status/2121272083938255069",
+     "label": "GIANTX's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
   },
   {
    "date": "2026-11-13",
@@ -617,10 +617,10 @@
   },
   {
    "date": "2026-11-13",
-   "player": "Lot",
-   "role": "Top",
+   "player": "ISMA",
+   "role": "Jungle",
    "staff": false,
-   "status": "inactive",
+   "status": "",
    "kind": "leave",
    "team": "GX",
    "teamName": "GIANTX",
@@ -708,6 +708,54 @@
   },
   {
    "date": "2026-11-09",
+   "player": "Mac",
+   "role": "Head of Coaching Development",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "player": "Garih",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
    "player": "Arvindir",
    "role": "Strategic Coach",
    "staff": true,
@@ -758,54 +806,6 @@
    "date": "2026-11-09",
    "player": "Hansen",
    "role": "Assistant Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "player": "Garih",
-   "role": "Assistant Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "player": "Mac",
-   "role": "Head of Coaching Development",
    "staff": true,
    "status": "",
    "kind": "leave",
@@ -995,17 +995,6 @@
    "staff": false,
    "status": "",
    "kind": "leave",
-   "team": "NAVI",
-   "teamName": "Natus Vincere",
-   "src": []
-  },
-  {
-   "date": "2026-08-01",
-   "player": "Empyros",
-   "role": "Top",
-   "staff": false,
-   "status": "",
-   "kind": "join",
    "team": "NAVI",
    "teamName": "Natus Vincere",
    "src": []
