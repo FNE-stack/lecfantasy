@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-01T10:31:34+00:00",
+ "updated": "2026-12-01T14:29:41+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-01",
+   "player": "Gaax",
+   "role": "Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "FNC",
+   "teamName": "Fnatic",
+   "src": [
+    {
+     "url": "https://x.com/FNATIC/status/2127764564141871263",
+     "label": "Fnatic's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "player": "Mikyx",
@@ -2432,6 +2450,13 @@
   }
  },
  "posts": {
+  "https://x.com/FNATIC/status/2127764564141871263": {
+   "author": "FNATIC",
+   "handle": "FNATIC",
+   "text": "Today, we say goodbye to @Gaax__\n\nYou climbed your way up from our academy team, showing your immense dedication as a coach and a person. Thank you for your hard work throughout these years together, and we wish you all the best in the future. #ALWAYSFNATIC",
+   "media": true,
+   "when": "December 1, 2026"
+  },
   "https://x.com/G2League/status/2127460581867151739": {
    "author": "G2 League of Legends",
    "handle": "G2League",
