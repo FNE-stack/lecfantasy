@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-01T14:29:41+00:00",
+ "updated": "2026-12-01T20:30:48+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-01",
+   "player": "BrokenBlade",
+   "role": "Top",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "MKOI",
+   "teamName": "Movistar KOI",
+   "src": [
+    {
+     "url": "https://x.com/MovistarKOILoL/status/2127856794974429281",
+     "label": "Movistar KOI's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "G2 Esports",
+   "fromTeam": "G2"
+  },
+  {
+   "date": "2026-12-01",
+   "player": "Carzzy",
+   "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "MKOI",
+   "teamName": "Movistar KOI",
+   "src": [
+    {
+     "url": "https://x.com/MovistarKOILoL/status/2127856794974429281",
+     "label": "Movistar KOI's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Team Vitality",
+   "fromTeam": "VIT"
+  },
   {
    "date": "2026-12-01",
    "player": "Gaax",
@@ -20,58 +60,6 @@
      "sheep": false
     }
    ]
-  },
-  {
-   "date": "2026-11-30",
-   "player": "Mikyx",
-   "role": "Support",
-   "staff": false,
-   "status": "",
-   "kind": "move",
-   "team": "G2",
-   "teamName": "G2 Esports",
-   "src": [
-    {
-     "url": "https://x.com/G2League/status/2127460581867151739",
-     "label": "G2 Esports' X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/G2League/status/2127472586154254625",
-     "label": "G2 Esports' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ],
-   "from": "SK Gaming",
-   "fromTeam": "SK"
-  },
-  {
-   "date": "2026-11-30",
-   "player": "Lyncas",
-   "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "move",
-   "team": "G2",
-   "teamName": "G2 Esports",
-   "src": [
-    {
-     "url": "https://x.com/G2League/status/2127460581867151739",
-     "label": "G2 Esports' X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/G2League/status/2127472586154254625",
-     "label": "G2 Esports' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ],
-   "from": "Team Vitality",
-   "fromTeam": "VIT"
   },
   {
    "date": "2026-11-30",
@@ -101,9 +89,35 @@
   },
   {
    "date": "2026-11-30",
-   "player": "Duffman",
-   "role": "Assistant Coach",
-   "staff": true,
+   "player": "Lyncas",
+   "role": "Jungle",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "G2",
+   "teamName": "G2 Esports",
+   "src": [
+    {
+     "url": "https://x.com/G2League/status/2127460581867151739",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/G2League/status/2127472586154254625",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Team Vitality",
+   "fromTeam": "VIT"
+  },
+  {
+   "date": "2026-11-30",
+   "player": "Mikyx",
+   "role": "Support",
+   "staff": false,
    "status": "",
    "kind": "move",
    "team": "G2",
@@ -124,6 +138,32 @@
    ],
    "from": "SK Gaming",
    "fromTeam": "SK"
+  },
+  {
+   "date": "2026-11-30",
+   "player": "Mithy",
+   "role": "Head Coach",
+   "staff": true,
+   "status": "",
+   "kind": "move",
+   "team": "G2",
+   "teamName": "G2 Esports",
+   "src": [
+    {
+     "url": "https://x.com/G2League/status/2127460581867151739",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/G2League/status/2127472586154254625",
+     "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Team Heretics",
+   "fromTeam": "TH"
   },
   {
    "date": "2026-11-30",
@@ -153,8 +193,8 @@
   },
   {
    "date": "2026-11-30",
-   "player": "Mithy",
-   "role": "Head Coach",
+   "player": "Duffman",
+   "role": "Assistant Coach",
    "staff": true,
    "status": "",
    "kind": "move",
@@ -174,26 +214,8 @@
      "sheep": false
     }
    ],
-   "from": "Team Heretics",
-   "fromTeam": "TH"
-  },
-  {
-   "date": "2026-11-27",
-   "player": "BrokenBlade",
-   "role": "Top",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "G2",
-   "teamName": "G2 Esports",
-   "src": [
-    {
-     "url": "https://x.com/G2League/status/2126354914427261304",
-     "label": "G2 Esports' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
+   "from": "SK Gaming",
+   "fromTeam": "SK"
   },
   {
    "date": "2026-11-25",
@@ -320,24 +342,6 @@
   },
   {
    "date": "2026-11-18",
-   "player": "Daglas",
-   "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "TH",
-   "teamName": "Team Heretics",
-   "src": [
-    {
-     "url": "https://x.com/HereticsLEC/status/2123083824045371622",
-     "label": "Team Heretics' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-18",
    "player": "Boukada",
    "role": "Jungle",
    "staff": false,
@@ -368,6 +372,42 @@
     {
      "url": "https://x.com/KarmineCorp/status/2123099633605820432",
      "label": "Karmine Corp's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "player": "Daglas",
+   "role": "Jungle",
+   "staff": false,
+   "status": "",
+   "kind": "leave",
+   "team": "TH",
+   "teamName": "Team Heretics",
+   "src": [
+    {
+     "url": "https://x.com/HereticsLEC/status/2123083824045371622",
+     "label": "Team Heretics' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "player": "Supa",
+   "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "leave",
+   "team": "MKOI",
+   "teamName": "Movistar KOI",
+   "src": [
+    {
+     "url": "https://x.com/MovistarKOILoL/status/2122695200619254170",
+     "label": "Movistar KOI's X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -459,18 +499,36 @@
    ]
   },
   {
-   "date": "2026-11-17",
-   "player": "Supa",
-   "role": "Bot",
+   "date": "2026-11-16",
+   "player": "Fleshy",
+   "role": "Support",
    "staff": false,
    "status": "",
    "kind": "leave",
-   "team": "MKOI",
-   "teamName": "Movistar KOI",
+   "team": "VIT",
+   "teamName": "Team Vitality",
    "src": [
     {
-     "url": "https://x.com/MovistarKOILoL/status/2122695200619254170",
-     "label": "Movistar KOI's X Post",
+     "url": "https://x.com/TeamVitalityLOL/status/2122366838302491015",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "player": "LIDER",
+   "role": "Mid",
+   "staff": false,
+   "status": "inactive",
+   "kind": "leave",
+   "team": "SK",
+   "teamName": "SK Gaming",
+   "src": [
+    {
+     "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
+     "label": "SK Gaming's X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -480,6 +538,24 @@
    "date": "2026-11-16",
    "player": "Jopa",
    "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "leave",
+   "team": "SK",
+   "teamName": "SK Gaming",
+   "src": [
+    {
+     "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "player": "Skeanz",
+   "role": "Jungle",
    "staff": false,
    "status": "",
    "kind": "leave",
@@ -532,60 +608,6 @@
   },
   {
    "date": "2026-11-16",
-   "player": "Skeanz",
-   "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "SK",
-   "teamName": "SK Gaming",
-   "src": [
-    {
-     "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
-     "label": "SK Gaming's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "player": "LIDER",
-   "role": "Mid",
-   "staff": false,
-   "status": "inactive",
-   "kind": "leave",
-   "team": "SK",
-   "teamName": "SK Gaming",
-   "src": [
-    {
-     "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
-     "label": "SK Gaming's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "player": "Fleshy",
-   "role": "Support",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2122366838302491015",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
    "player": "Alphari",
    "role": "Assistant Coach",
    "staff": true,
@@ -622,24 +644,6 @@
   },
   {
    "date": "2026-11-14",
-   "player": "Oscarinin",
-   "role": "Top",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "GX",
-   "teamName": "GIANTX",
-   "src": [
-    {
-     "url": "https://x.com/GIANTXLeague/status/2121619160212119708",
-     "label": "GIANTX's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-14",
    "player": "Flakked",
    "role": "Bot",
    "staff": false,
@@ -657,9 +661,9 @@
    ]
   },
   {
-   "date": "2026-11-13",
-   "player": "Jun",
-   "role": "Support",
+   "date": "2026-11-14",
+   "player": "Oscarinin",
+   "role": "Top",
    "staff": false,
    "status": "",
    "kind": "leave",
@@ -667,26 +671,8 @@
    "teamName": "GIANTX",
    "src": [
     {
-     "url": "https://x.com/GIANTXLeague/status/2121272083938255069",
+     "url": "https://x.com/GIANTXLeague/status/2121619160212119708",
      "label": "GIANTX's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "player": "Carzzy",
-   "role": "Bot",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2121287025923891354",
-     "label": "Team Vitality's X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -698,24 +684,6 @@
    "role": "Jungle",
    "staff": false,
    "status": "",
-   "kind": "leave",
-   "team": "GX",
-   "teamName": "GIANTX",
-   "src": [
-    {
-     "url": "https://x.com/GIANTXLeague/status/2121272083938255069",
-     "label": "GIANTX's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "player": "Lot",
-   "role": "Top",
-   "staff": false,
-   "status": "inactive",
    "kind": "leave",
    "team": "GX",
    "teamName": "GIANTX",
@@ -746,6 +714,42 @@
     }
    ],
    "to": "BNK FEARX"
+  },
+  {
+   "date": "2026-11-13",
+   "player": "Lot",
+   "role": "Top",
+   "staff": false,
+   "status": "inactive",
+   "kind": "leave",
+   "team": "GX",
+   "teamName": "GIANTX",
+   "src": [
+    {
+     "url": "https://x.com/GIANTXLeague/status/2121272083938255069",
+     "label": "GIANTX's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "player": "Jun",
+   "role": "Support",
+   "staff": false,
+   "status": "",
+   "kind": "leave",
+   "team": "GX",
+   "teamName": "GIANTX",
+   "src": [
+    {
+     "url": "https://x.com/GIANTXLeague/status/2121272083938255069",
+     "label": "GIANTX's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
   },
   {
    "date": "2026-11-12",
@@ -2450,6 +2454,13 @@
   }
  },
  "posts": {
+  "https://x.com/MovistarKOILoL/status/2127856794974429281": {
+   "author": "Movistar KOI League of Legends",
+   "handle": "MovistarKOILoL",
+   "text": "El nuevo capítulo de Movistar KOI.",
+   "media": true,
+   "when": "December 1, 2026"
+  },
   "https://x.com/FNATIC/status/2127764564141871263": {
    "author": "FNATIC",
    "handle": "FNATIC",
@@ -2463,13 +2474,6 @@
    "text": "We let Caps choose our 2027 Roster 🐐\n\nWelcome to G2 @lyncaslol and @SHFT_Rooster and welcome back @mikyx and @mithygg!",
    "media": true,
    "when": "November 30, 2026"
-  },
-  "https://x.com/G2League/status/2126354914427261304": {
-   "author": "G2 League of Legends",
-   "handle": "G2League",
-   "text": "5 years, 554 games, 12 trophies.\n\nFrom motivational speeches to god-tier ragebaiting and award worthy acting, you’ll always be our favorite yapper.\nThank you for everything Topfather @BrokenBlade 🌹",
-   "media": true,
-   "when": "November 27, 2026"
   },
   "https://x.com/ShiftersGG/status/2125605445926559877": {
    "author": "Shifters",
@@ -2513,13 +2517,6 @@
    "media": true,
    "when": "November 19, 2026"
   },
-  "https://x.com/HereticsLEC/status/2123083824045371622": {
-   "author": "Heretics LEC",
-   "handle": "HereticsLEC",
-   "text": "From Superliga to LES and all the way to the LEC.\n\nThank you for everything, Daglas 🤍\n\n9️⃣0️⃣ games\n1️⃣8️⃣1️⃣ maps\n5️⃣7️⃣ Ws\n🏆 Superliga Winter 2025\n🏆 LES Spring 2026\n🥈 EMEA Masters finalist#ThankYouDaglas #VamosHeretics",
-   "media": true,
-   "when": "November 18, 2026"
-  },
   "https://x.com/SolaryTV/status/2123098912341045402": {
    "author": "Solary",
    "handle": "SolaryTV",
@@ -2533,6 +2530,20 @@
    "text": "Une aventure exceptionnelle couronnée d'un trophée et de multiples succès, tant sur la scène européenne que mondiale.\n\nMerci pour tout @YikeLoL, much love 💙",
    "media": true,
    "when": "November 18, 2026"
+  },
+  "https://x.com/HereticsLEC/status/2123083824045371622": {
+   "author": "Heretics LEC",
+   "handle": "HereticsLEC",
+   "text": "From Superliga to LES and all the way to the LEC.\n\nThank you for everything, Daglas 🤍\n\n9️⃣0️⃣ games\n1️⃣8️⃣1️⃣ maps\n5️⃣7️⃣ Ws\n🏆 Superliga Winter 2025\n🏆 LES Spring 2026\n🥈 EMEA Masters finalist#ThankYouDaglas #VamosHeretics",
+   "media": true,
+   "when": "November 18, 2026"
+  },
+  "https://x.com/MovistarKOILoL/status/2122695200619254170": {
+   "author": "Movistar KOI League of Legends",
+   "handle": "MovistarKOILoL",
+   "text": "Casi toda una carrera junto a nosotros, compartiendo equipo, ilusiones y celebraciones.\n\nHa sido un honor verte competir con nuestros colores. Eres parte de la historia de este club.\n\nGracias por todo, Supa. Mucha suerte en lo que venga, esta siempre será tu casa.",
+   "media": true,
+   "when": "November 17, 2026"
   },
   "https://x.com/NAVILeague/status/2122721431242813879": {
    "author": "NAVI LOL",
@@ -2555,12 +2566,12 @@
    "media": true,
    "when": "November 17, 2026"
   },
-  "https://x.com/MovistarKOILoL/status/2122695200619254170": {
-   "author": "Movistar KOI League of Legends",
-   "handle": "MovistarKOILoL",
-   "text": "Casi toda una carrera junto a nosotros, compartiendo equipo, ilusiones y celebraciones.\n\nHa sido un honor verte competir con nuestros colores. Eres parte de la historia de este club.\n\nGracias por todo, Supa. Mucha suerte en lo que venga, esta siempre será tu casa.",
+  "https://x.com/TeamVitalityLOL/status/2122366838302491015": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "From our academy to the international stage, thank you @fleshyylol for proudly representing us for the past two years 💛\n\nWe’re grateful for your dedication and commitment to the team, and wish you the best in the future 🐝",
    "media": true,
-   "when": "November 17, 2026"
+   "when": "November 16, 2026"
   },
   "https://x.com/SKGamingLeague/status/2122352896175985025": {
    "author": "SK Gaming League of Legends",
@@ -2573,13 +2584,6 @@
    "author": "G2 League of Legends",
    "handle": "G2League",
    "text": "From stacking trophies and gapping bot lanes to waterboarding yourself in a bowl of ice, you’ve done it all Labrov James 🏀\n\nThank you and see you on the Rift, @Labrov12! 🐐",
-   "media": true,
-   "when": "November 16, 2026"
-  },
-  "https://x.com/TeamVitalityLOL/status/2122366838302491015": {
-   "author": "Team Vitality League",
-   "handle": "TeamVitalityLOL",
-   "text": "From our academy to the international stage, thank you @fleshyylol for proudly representing us for the past two years 💛\n\nWe’re grateful for your dedication and commitment to the team, and wish you the best in the future 🐝",
    "media": true,
    "when": "November 16, 2026"
   },
@@ -2608,13 +2612,6 @@
    "author": "GIANTX League of Legends",
    "handle": "GIANTXLeague",
    "text": "Almost two years together. That's no small thing in esports 💙\n\nFrom one year to the next, we kept raising the bar and came closer than ever to breaking into the Top 3.\n\nToday, we say goodbye to Jun, Lot, Noah and Isma.\n\nWe wish you all the best.",
-   "media": true,
-   "when": "November 13, 2026"
-  },
-  "https://x.com/TeamVitalityLOL/status/2121287025923891354": {
-   "author": "Team Vitality League",
-   "handle": "TeamVitalityLOL",
-   "text": "For the past 5 years, you’ve been a part of Team Vitality’s story on and off the rift. Thank you Matyáš for the laughs, the records, the outplays, and the couple unfortunate deaths on mid waves 💛\n\nWe’re grateful to everything you’ve given this team, and wish you nothing but the…",
    "media": true,
    "when": "November 13, 2026"
   },
