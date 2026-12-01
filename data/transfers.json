@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:34:22+00:00",
+ "updated": "2026-12-01T06:47:07+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -496,24 +496,6 @@
   },
   {
    "date": "2026-11-16",
-   "player": "Skeanz",
-   "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "SK",
-   "teamName": "SK Gaming",
-   "src": [
-    {
-     "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
-     "label": "SK Gaming's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
    "player": "Labrov",
    "role": "Support",
    "staff": false,
@@ -525,6 +507,24 @@
     {
      "url": "https://x.com/G2League/status/2122359119571001366",
      "label": "G2 Esports' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "player": "Skeanz",
+   "role": "Jungle",
+   "staff": false,
+   "status": "",
+   "kind": "leave",
+   "team": "SK",
+   "teamName": "SK Gaming",
+   "src": [
+    {
+     "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
+     "label": "SK Gaming's X Post",
      "domain": "x.com",
      "sheep": false
     }
