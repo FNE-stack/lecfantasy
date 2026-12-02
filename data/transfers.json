@@ -1,8 +1,46 @@
 {
- "updated": "2026-12-01T22:29:29+00:00",
+ "updated": "2026-12-02T18:37:21+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-02",
+   "player": "Naak Nako",
+   "role": "Top",
+   "staff": false,
+   "status": "",
+   "kind": "leave",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2128172361795207219",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "player": "Lopon",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "move",
+   "team": "TH",
+   "teamName": "Team Heretics",
+   "src": [
+    {
+     "url": "https://x.com/HereticsLEC/status/2128167752292565001",
+     "label": "Team Heretics' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Natus Vincere",
+   "fromTeam": "NAVI"
+  },
   {
    "date": "2026-12-01",
    "player": "BrokenBlade",
@@ -2472,6 +2510,20 @@
   }
  },
  "posts": {
+  "https://x.com/TeamVitalityLOL/status/2128172361795207219": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "From a rookie on our academy team, to an LEC MVP and helping secure our first international tournament in 8 years, you’ve grown into an accomplished and terrific player. You’ve been both a constant threat in the toplane on the rift as well as a generous and respected teammate off…",
+   "media": true,
+   "when": "December 2, 2026"
+  },
+  "https://x.com/HereticsLEC/status/2128167752292565001": {
+   "author": "Heretics LEC",
+   "handle": "HereticsLEC",
+   "text": "You already know him. Lopon is back.\n\nWe are glad to announce @Iceflawlopon's return to the team as our new Assistant Coach 📊#VamosHeretics",
+   "media": true,
+   "when": "December 2, 2026"
+  },
   "https://x.com/MovistarKOILoL/status/2127856794974429281": {
    "author": "Movistar KOI League of Legends",
    "handle": "MovistarKOILoL",
