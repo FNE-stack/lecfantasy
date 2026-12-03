@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-02T20:31:03+00:00",
+ "updated": "2026-12-03T18:34:53+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-03",
+   "player": "Striker",
+   "role": "Head Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2128534731394355238",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "player": "Naak Nako",
@@ -2511,6 +2529,13 @@
   }
  },
  "posts": {
+  "https://x.com/ShiftersGG/status/2128534731394355238": {
+   "author": "Shifters",
+   "handle": "ShiftersGG",
+   "text": "Through the highs and lows, from our journey to Worlds to the more challenging seasons, you've been an important part of our history.  \n\nYour passion, dedication and commitment to the team over the years have left a lasting mark on our organization. \n\nThank you for everything,…",
+   "media": true,
+   "when": "December 3, 2026"
+  },
   "https://x.com/TeamVitalityLOL/status/2128172361795207219": {
    "author": "Team Vitality League",
    "handle": "TeamVitalityLOL",
