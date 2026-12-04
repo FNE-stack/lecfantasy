@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-03T18:34:53+00:00",
+ "updated": "2026-12-04T16:25:14+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-04",
+   "player": "Odoamne",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "FNC",
+   "teamName": "Fnatic",
+   "src": [
+    {
+     "url": "https://x.com/Odoamne/status/2128881416876528041",
+     "label": "Odoamne's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "player": "Troubleinc",
+   "role": "Ambassador",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2128851955011510685",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "player": "Striker",
@@ -2529,6 +2565,20 @@
   }
  },
  "posts": {
+  "https://x.com/Odoamne/status/2128881416876528041": {
+   "author": "Andrei Pascu",
+   "handle": "Odoamne",
+   "text": "As we're moving into the 2027 season, I'm looking for part time projects with League teams.\n\nIf any Tier1/2 team globally is interested in expanding their staff on a positional/auxiliary side, please reach out\n\nIf Baus won, so can you👍\n\nRTs or child will cry",
+   "media": true,
+   "when": "December 4, 2026"
+  },
+  "https://x.com/TeamVitalityLOL/status/2128851955011510685": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "From the highs of regular season, all the way to China for Demacia Cup, you've cheered for us throughout the year and for that we are so grateful 💛 \n\nThank you @g_troubleinc for an amazing season, we wish you nothing but the best for the future 🐝",
+   "media": true,
+   "when": "December 4, 2026"
+  },
   "https://x.com/ShiftersGG/status/2128534731394355238": {
    "author": "Shifters",
    "handle": "ShiftersGG",
