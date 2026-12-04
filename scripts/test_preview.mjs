@@ -16,7 +16,7 @@ require('../preview.js');
 const S = globalThis.LECScoring, P = globalThis.LECPreview;
 
 const league = JSON.parse(readFileSync(new URL('../data/league.json', import.meta.url), 'utf8'));
-const players = JSON.parse(readFileSync(new URL('../data/players.json', import.meta.url), 'utf8'));
+const players = JSON.parse(readFileSync(new URL('../data/archive/2026/players.json', import.meta.url), 'utf8'));
 
 let fails = 0;
 const ok = (n, c, m) => { if (c) console.log(`  ok   ${n}: ${m}`); else { fails++; console.log(`  FAIL ${n}: ${m}`); } };

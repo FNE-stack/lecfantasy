@@ -113,16 +113,31 @@ def resolve_season(want):
         raise SystemExit("LEC not found in getLeagues")
     tours = gw("getTournamentsForLeague", leagueId=lec["id"])["leagues"][0]["tournaments"]
     today = datetime.date.today().isoformat()
-    started = [t for t in tours if t["startDate"] <= today]
-    if not started:
-        raise SystemExit("no LEC tournament has started yet")
-    year = str(want) if want and want != "auto" else max(started, key=lambda t: t["startDate"])["slug"].rsplit("_", 1)[-1]
+    year = str(want) if want and want != "auto" else auto_year(tours, today)
     season = sorted([t for t in tours if t["slug"].endswith("_" + year)], key=lambda t: t["startDate"])
     if not season:
         raise SystemExit(f"no LEC tournaments for season {year}")
     begun = [t for t in season if t["startDate"] <= today]
     current = begun[-1] if begun else season[0]
     return lec, year, season, current
+
+
+def auto_year(tours, today):
+    """The season to show: the year of the latest started tournament - UNLESS
+    that whole season is over and the next one is already listed. Waiting for
+    the first match of the new year kept the finished season's points on every
+    page for four off-season months (and the draft pool on last year's teams)
+    while Riot had long published the next season's splits."""
+    year_of = lambda t: t["slug"].rsplit("_", 1)[-1]
+    started = [t for t in tours if t["startDate"] <= today]
+    if not started:
+        return min(year_of(t) for t in tours)
+    year = year_of(max(started, key=lambda t: t["startDate"]))
+    this = [t for t in tours if year_of(t) == year]
+    later = sorted({year_of(t) for t in tours if year_of(t) > year})
+    if later and all(t["endDate"] < today for t in this):
+        return later[0]
+    return year
 
 
 # ── teams + rosters ────────────────────────────────────────────────────────
@@ -140,14 +155,20 @@ def participants(tournament_id):
     return ids
 
 
-def teams_and_players(part_names):
-    all_teams = gw("getTeams")["teams"]
+def teams_and_players(part_names, home="LEC", codes=None, all_teams=None):
+    """Teams and rosters. Matched by team name (part_names) or, for leagues
+    whose participants come from the schedule, by team code (codes)."""
+    all_teams = all_teams if all_teams is not None else gw("getTeams")["teams"]
     teams, players = [], []
     for t in all_teams:
-        if t["name"] not in part_names:
+        if codes is not None:
+            if t.get("code") not in codes:
+                continue
+        elif t["name"] not in part_names:
             continue
-        # several historic orgs share a name across leagues; prefer the LEC one
-        if (t.get("homeLeague") or {}).get("name") not in ("LEC", None):
+        # several historic orgs share a name/code across leagues; prefer the home one
+        homes = (home,) if isinstance(home, str) else tuple(home)
+        if (t.get("homeLeague") or {}).get("name") not in homes + (None,):
             continue
         teams.append({
             "id": t["id"], "code": t["code"], "name": t["name"],
@@ -223,10 +244,33 @@ def series_games(event):
     return out
 
 
-def fetch_games(tournament_id, known_games, slug):
-    events = gw("getCompletedEvents", tournamentId=tournament_id)["schedule"]["events"]
+def fetch_games(tournament_id, known_games, slug, events=None, limit=None):
+    """events: matches to read, shaped like getCompletedEvents. The LPL's
+    getCompletedEvents is nearly empty (2026: 5 of 249 finished series), so
+    other leagues pass their finished matches from the schedule instead.
+    limit: stop starting NEW matches once this many new games were read, so
+    one scheduled run never tries to backfill a whole league."""
+    if events is None:
+        events = gw("getCompletedEvents", tournamentId=tournament_id)["schedule"]["events"]
+    by_match = {}
+    for gid, rs in known_games.items():
+        if rs:
+            by_match.setdefault(rs[0].get("match"), []).append(gid)
     rows, fresh, skipped = [], 0, 0
     for e in events:
+        # A match whose games are all cached needs no request at all. Matches
+        # from the schedule say how many games were played (_ngames: the sum
+        # of both series scores), so this is checkable without asking.
+        have = by_match.get(e["match"]["id"], [])
+        if e.get("_ngames") and len(have) >= e["_ngames"]:
+            for gid in have:
+                rows.extend(known_games[gid])
+            skipped += len(have)
+            continue
+        if limit is not None and fresh >= limit:
+            for gid in have:
+                rows.extend(known_games[gid])
+            continue
         m = e["match"]
         teams = m["teams"]
         if len(teams) != 2:
@@ -427,8 +471,13 @@ def main():
     a = ap.parse_args()
 
     config = load_json(os.path.join(ROOT, "data", "config.json"), {})
+    # Admin -> Einstellungen -> "Saison umstellen" writes config.tournament
+    # (e.g. "lec_winter_2027" or "auto"); this used to read only config.season,
+    # so that setting silently did nothing.
+    cfg_t = config.get("tournament")
+    cfg_year = cfg_t.rsplit("_", 1)[-1] if cfg_t and cfg_t != "auto" else None
     want = a.season or (a.tournament.rsplit("_", 1)[-1] if a.tournament and a.tournament != "auto" else None) \
-        or config.get("season") or "auto"
+        or config.get("season") or cfg_year or "auto"
     lec, year, season, cur = resolve_season(want)
     today = datetime.date.today().isoformat()
     print(f"season {year}: " + ", ".join(t["slug"] for t in season) + f" · current: {cur['slug']}")
@@ -442,8 +491,30 @@ def main():
             if part:
                 pool_tour = t
                 break
-    print(f"  pool from {pool_tour['slug']}: {len(part)} teams: {', '.join(sorted(part.values()))}")
-    teams, players = teams_and_players(set(part))
+    provisional = False
+    codes = None
+    if not part:
+        # Pre-season: no match of the new season played yet. Rosters come from
+        # getTeams, i.e. as Riot currently records them, so off-season moves
+        # show up; marked provisional until the first match is played. WHICH
+        # teams: the new season's schedule as soon as it names them (a team
+        # change shows there first), else last season's final split.
+        provisional = True
+        named = {x["code"] for e in fetch_schedule(lec["id"], season[0]) for x in e["teams"]} - {"TBD", ""}
+        if named:
+            codes, part = named, {c: c for c in named}
+            print(f"  pool: no match played yet - teams from the {season[0]['slug']} schedule")
+    if not part:
+        all_tours = gw("getTournamentsForLeague", leagueId=lec["id"])["leagues"][0]["tournaments"]
+        prev = sorted([t for t in all_tours if t["startDate"] <= today], key=lambda t: t["startDate"])
+        for t in reversed(prev):
+            part = participants(t["id"])
+            if part:
+                pool_tour, provisional = t, True
+                break
+    print(f"  pool from {pool_tour['slug']}{' (provisional)' if provisional else ''}: "
+          f"{len(part)} teams: {', '.join(sorted(part.values()))}")
+    teams, players = teams_and_players(set(part), codes=codes)
     print(f"  {len(teams)} teams resolved, {len(players)} players in pool")
     if not players:
         print("!! empty player pool - leaving existing data untouched", file=sys.stderr)
@@ -493,7 +564,7 @@ def main():
         "teams.json": {"tournament": cur["slug"], "season": year, "updated": now,
                        "league": {"name": lec["name"], "logo": https(lec.get("image"))}, "teams": teams},
         "players.json": {"tournament": pool_tour["slug"], "season": year, "updated": now,
-                         "players": players, "former": list(former.values())},
+                         "provisional": provisional, "players": players, "former": list(former.values())},
         "stats.json": {"tournament": cur["slug"], "season": year, "tournaments": [t["slug"] for t in season],
                        "updated": now, "source": "lolesports", "games": rows, "missing": MISSING},
         "schedule.json": {"tournament": cur["slug"], "season": year, "updated": now, "events": sched},
@@ -516,6 +587,19 @@ def main():
         print(json.dumps(out["season.json"], indent=1, ensure_ascii=False))
         return 0
     os.makedirs(a.out, exist_ok=True)
+    # A new season replaces the files below. Keep the finished one in
+    # data/archive/<year>/ first - its points must leave the league pages,
+    # but the record of a whole season should not simply be deleted.
+    old_year = str(old.get("season") or "")
+    if old_year and old_year != year:
+        arch = os.path.join(a.out, "archive", old_year)
+        os.makedirs(arch, exist_ok=True)
+        for fn in ("stats.json", "schedule.json", "season.json", "standings.json", "teams.json", "players.json"):
+            src, dst = os.path.join(a.out, fn), os.path.join(arch, fn)
+            if os.path.exists(src) and not os.path.exists(dst):
+                with open(src, encoding="utf-8") as f_in, open(dst, "w", encoding="utf-8", newline="\n") as f_out:
+                    f_out.write(f_in.read())
+        print(f"  season {old_year} -> {year}: archived {old_year} to data/archive/{old_year}/")
     for fn, data in out.items():
         path = os.path.join(a.out, fn)
         with open(path, "w", encoding="utf-8", newline="\n") as f:

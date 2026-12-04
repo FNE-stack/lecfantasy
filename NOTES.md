@@ -143,6 +143,26 @@ Admin-Tabs; ausgeloggt keine Mitgliedsdaten sichtbar.
 - Testmodus-Ende: Leute, die während des Tests beigetreten sind, behalten Konto + Passwort.
 - events-ui.js: app.js ist eine Closure → `window.LECEventsInit(app)` bekommt die Helfer.
 
+## Saison 2027, Menü, andere Ligen (04.12.2026)
+
+- **Saisonwechsel automatisch**: „auto" geht weiter, sobald eine Saison komplett vorbei ist
+  und Riot die nächste listet (vorher erst beim ersten Spiel → 4 Monate lang 2026-Punkte).
+  2027 = `lec_winter_2027`, `lec_spring_2027`, `lec_summer_2027` (neue Slugs, kein `split_N`).
+  Pool vor dem ersten Spiel aus dem 2027-Spielplan (Kader = aktueller Stand bei Riot),
+  `players.json.provisional = true`. Admin „Saison umstellen" (`config.tournament`) wird
+  jetzt gelesen — vorher ignoriert.
+- **2026 archiviert** in `data/archive/2026/` (nicht angezeigt; zwei Tests nutzen es als
+  gespielte Saison). Ruhmeshalle/Events unberührt.
+- **Draft** nicht mehr im Menü: Übersicht-Knopf bis zum Draft, Banner auf allen Seiten, solange
+  er live ist. **Fantasy-Transfers** (Mein Team) nur bei offenem Fenster, „immer" oder
+  wartendem Angebot. **Transferfenster** (echte Wechsel, Ticker) nur in der Off-Season.
+- **Ligen-Tab** (ex „LEC"): LCK, LPL, LCS, LCP, CBLOL — nur anschauen, keine Punkte. Fabian
+  will NUR die neue Saison, keine Vergangenheit: `scripts/fetch_leagues.py` holt eine Liga erst,
+  wenn ihre neueste Saison läuft/kommt; sonst `waiting` im Index. Spiele kommen aus dem
+  SPIELPLAN (LPL-`getCompletedEvents` ist fast leer). Max. 150 neue Spiele pro Lauf.
+  Gleiche Ansichten wie LEC (D wird beim Zeichnen getauscht), plus Statistik-Tabelle.
+- **Live**: alle sechs Ligen sichtbar; Punkte/Badge weiter nur LEC.
+
 ## Dateien
 
 | Datei | Zweck |

@@ -49,11 +49,12 @@ const status = () => (L() ? S.draftStatus(L()) : 'lobby');
 const mgr = id => ((L() && L().managers) || []).find(m => m.id === id);
 const mgrName = id => { const m = mgr(id); return m ? m.name : id; };
 const initials = n => String(n || '?').trim().slice(0, 1).toUpperCase();
-const splitLabel = slug => String(slug || '').replace(/^lec_/, '').replace(/_\d{4}$/, '').replace(/^split_(\d)$/, 'Split $1').replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+const splitLabel = slug => String(slug || '').replace(/^(lec|lck|lpl|lcs)_/, '').replace(/_\d{4}$/, '').replace(/^split_(\d)$/, 'Split $1').replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 const weekName = b => (b || '').replace(/^Week (\d+)$/, 'Woche $1').replace('Finals', 'Finale');
 // a calendar key is "split|block"; plain block names still work
 const blockLabel = k => String(k || '').includes('|') ? splitLabel(k.split('|')[0]) + ' · ' + weekName(k.split('|').slice(1).join('|')) : weekName(k);
-const shortBlock = k => { const [sp, b] = String(k).split('|'); return 'S' + (String(sp).match(/split_(\d)/) || [0, '?'])[1] + ' ' + weekName(b).replace('Woche ', 'W').replace('Playoffs', 'PO').replace('Finale', 'F'); };
+const splitNo = sp => (String(sp).match(/split_(\d)/) || [])[1] || String(((D.season.tournaments || []).findIndex(t => t.slug === sp) + 1) || '?');
+const shortBlock = k => { const [sp, b] = String(k).split('|'); return 'S' + splitNo(sp) + ' ' + weekName(b).replace('Woche ', 'W').replace('Playoffs', 'PO').replace('Finale', 'F'); };
 const scoring = () => (L() && L().scoring) || U.DEFAULT_SCORING;
 const season = id => { if (!SEASON.has(id)) SEASON.set(id, U.playerSeason(D, id)); return SEASON.get(id); };
 const owner = id => (L() ? S.ownership(L()).get(id) || null : null);
@@ -345,7 +346,7 @@ function viewManager(id, isMe) {
   if (isMe) h += lineupCard();
   if (isMe && status() === 'done') {
     const tr = S.transferRules(L()), win = S.transferWindow(L(), undefined, D.season), n = pendingForMe();
-    if (tr.enabled || tr.freeAgents) h += `<a class="note" href="#/transfers" style="display:flex;align-items:center;gap:12px;color:inherit">
+    if ((tr.enabled || tr.freeAgents) && (tr.mode === 'always' || win.open || n)) h += `<a class="note" href="#/transfers" style="display:flex;align-items:center;gap:12px;color:inherit">
       <span>⇄</span><div style="flex:1">${n ? `<b>${n} Trade-Angebot${n > 1 ? 'e' : ''} für dich.</b> ` : ''}Transfers: ${tr.mode === 'always' || win.open ? '<b>Fenster offen</b>' : 'Fenster zu'} — Trades und Free Agents.</div><span class="btn gold sm">Öffnen</span></a>`;
   }
   h += `<div class="grid g-main" style="margin-bottom:18px">
@@ -802,7 +803,8 @@ function viewPlayer(id) {
 }
 
 // ── LEC: schedule, table, playoffs, teams ─────────────────────────────────
-const lecUi = { tab: 'plan', split: null, team: '', mine: false, tTeam: '', tKind: 'all' };
+const lecUi = { tab: 'plan', split: null, team: '', mine: false, tTeam: '', tKind: 'all',
+  league: 'lec', oteam: '', sRole: '', sSort: 'kda' };
 
 // ── Transfer ticker (data/transfers.json, from Leaguepedia) ──
 const TICKER_DAYS = 21;
@@ -875,11 +877,27 @@ function myTeams() {
   if (!loggedIn()) return new Set();
   return new Set((S.rosters(L())[me()] || []).map(id => (D.P.get(id) || {}).team).filter(Boolean));
 }
+// The real-world transfer window: between seasons only. Before the season's
+// first match (pre-season) or once every split is done. During the season the
+// board of 2027 rumours is noise, so the tab and the ticker go away.
+function offSeason() {
+  const ts = D.season.tournaments || [];
+  if (!ts.length) return true;
+  const now = new Date().toISOString();
+  const started = ts.some(t => (t.firstMatch || t.start || '9') <= now);
+  return !started || ts.every(t => t.done);
+}
 function viewLec() {
+  const other = lecUi.league !== 'lec';
+  if (other) return leagueSwitch() + viewOtherLeague();
+  const offs = offSeason();
+  if (lecUi.tab === 'transfers' && !offs) lecUi.tab = 'plan';
+  if (lecUi.tab === 'stats') lecUi.tab = 'plan';
   const split = lecUi.split || defaultSplit();
-  const tabs = [['plan', 'Spielplan'], ['table', 'Tabelle'], ['bracket', 'Playoffs'], ['teams', 'Teams'], ['transfers', 'Transferfenster']];
+  const tabs = [['plan', 'Spielplan'], ['table', 'Tabelle'], ['bracket', 'Playoffs'], ['teams', 'Teams']]
+    .concat(offs ? [['transfers', 'Transferfenster']] : []);
   const splits = splitsOfSeason();
-  const head = pageHead(esc(D.stats.season ? 'Saison ' + D.stats.season : 'LEC'), 'LEC',
+  const head = leagueSwitch() + pageHead(esc(D.stats.season ? 'Saison ' + D.stats.season : 'LEC'), 'LEC',
     `<div class="chips">${tabs.map(([k, l]) => `<button class="chip ${lecUi.tab === k ? 'on' : ''}" data-lectab="${k}">${l}</button>`).join('')}</div>`);
   const splitChips = lecUi.tab === 'teams' || lecUi.tab === 'transfers' ? '' : `<div class="chips" style="margin-bottom:14px">${splits.map(sl => `<button class="chip ${sl === split ? 'on' : ''}" data-lecsplit="${esc(sl)}">${esc(splitLabel(sl))}</button>`).join('')}</div>`;
   let body = '';
@@ -888,7 +906,152 @@ function viewLec() {
   else if (lecUi.tab === 'bracket') body = lecBracket(split);
   else if (lecUi.tab === 'transfers') body = lecTransfers();
   else body = teamsGrid();
-  return head + transferTicker() + splitChips + body;
+  return head + (offs ? transferTicker() : '') + splitChips + body;
+}
+
+// ── Other leagues (LCK, LPL, LCS, past LEC seasons): to look at, not to play ──
+// data/leagues/index.json lists them; each league's files are loaded the first
+// time it is opened. They are drawn by the SAME views as the LEC (schedule,
+// table, playoffs, teams), with D swapped for the league's data while drawing.
+const LG = { index: null, loading: false, data: {}, stats: {} };
+async function loadLeagueIndex() {
+  if (LG.index || LG.loading) return;
+  LG.loading = true;
+  LG.index = (await U.getJson('data/leagues/index.json', true)) || { leagues: [] };
+  LG.loading = false;
+  if (path() === '/lec') render();
+}
+async function loadLeague(key) {
+  if (LG.data[key] !== undefined) return;
+  LG.data[key] = null;   // loading
+  const e = (LG.index.leagues || []).find(x => x.league + '-' + x.season === key);
+  const [d, st] = await Promise.all([U.getJson('data/leagues/' + e.file, true), U.getJson('data/leagues/' + e.stats, true)]);
+  LG.data[key] = d || false;
+  LG.stats[key] = (st && st.games) || [];
+  if (path() === '/lec') render();
+}
+function leagueSwitch() {
+  if (!LG.index) { loadLeagueIndex(); return ''; }
+  // Only leagues whose NEW season is listed; the others wait for Riot's
+  // schedule and are named once, so they read as coming, not missing.
+  const all = LG.index.leagues || [];
+  const entries = all.filter(e => !e.waiting && e.file);
+  const waiting = all.filter(e => e.waiting).map(e => esc(e.name));
+  const chip = (key, label) => `<button class="chip ${lecUi.league === key ? 'on' : ''}" data-league="${esc(key)}">${label}</button>`;
+  const chips = entries.length ? `<div class="chips league-switch">${chip('lec', 'LEC')}${entries.map(e => chip(e.league + '-' + e.season, esc(e.name))).join('')}</div>` : '';
+  const note = waiting.length && lecUi.league === 'lec'
+    ? `<div class="note league-wait">${waiting.join(', ')}: Spielplan der neuen Saison noch nicht veröffentlicht — erscheint hier automatisch, sobald Riot ihn einträgt.</div>` : '';
+  return chips + note;
+}
+// D-shaped object for one league, so the LEC views can draw it.
+function leagueData(key) {
+  const d = LG.data[key];
+  const T = new Map((d.teams || []).map(t => [t.code, t])), P = new Map((d.players || []).map(x => [x.id, x]));
+  return Object.assign({}, D, {
+    schedule: { events: d.schedule || [] }, standings: { tournaments: d.standings || {} },
+    teams: { teams: d.teams || [], league: d.league }, players: { players: d.players || [] },
+    season: { tournaments: d.tournaments || [] }, stats: { games: LG.stats[key] || [], season: d.season },
+    T, P,
+  });
+}
+function withLeague(key, fn) {
+  const saved = D;
+  D = leagueData(key);
+  try { return fn(); } finally { D = saved; }
+}
+function viewOtherLeague() {
+  const key = lecUi.league;
+  if (!LG.index) return card('Ligen', '<div class="empty">Lade …</div>');
+  if (LG.data[key] === undefined) loadLeague(key);
+  const d = LG.data[key];
+  if (d === undefined || d === null) return card('Ligen', '<div class="empty">Lade …</div>');
+  if (d === false) return card('Ligen', '<div class="empty">Diese Liga konnte nicht geladen werden.</div>');
+  if (lecUi.tab === 'transfers') lecUi.tab = 'plan';
+  return withLeague(key, () => {
+    const name = (d.league && d.league.name) || key;
+    const tabs = [['plan', 'Spielplan'], ['table', 'Tabelle'], ['bracket', 'Playoffs'], ['teams', 'Teams'], ['stats', 'Statistiken']];
+    const idx = (LG.index.leagues || []).find(x => x.league + '-' + x.season === key) || {};
+    const partial = idx.gamesTotal && idx.games < idx.gamesTotal
+      ? `<div class="note">Statistiken: ${idx.games} von ${idx.gamesTotal} Spielen geladen, der Rest kommt mit den nächsten Updates.</div>` : '';
+    const head = pageHead('Saison ' + esc(d.season) + ' · nur zum Anschauen', esc(name),
+      `<div class="chips">${tabs.map(([k, l]) => `<button class="chip ${lecUi.tab === k ? 'on' : ''}" data-lectab="${k}">${l}</button>`).join('')}</div>`);
+    if (lecUi.oteam) return head + otherTeam(lecUi.oteam);
+    const split = lecUi.split && splitsOfSeason().includes(lecUi.split) ? lecUi.split : defaultSplit();
+    const splitChips = lecUi.tab === 'teams' ? '' : `<div class="chips" style="margin-bottom:14px">${(lecUi.tab === 'stats' ? [['', 'Ganze Saison']] : [])
+      .concat(splitsOfSeason().map(sl => [sl, splitLabel(sl)])).map(([sl, l]) => `<button class="chip ${(lecUi.tab === 'stats' ? (lecUi.split || '') === sl : sl === split) ? 'on' : ''}" data-lecsplit="${esc(sl)}">${esc(l)}</button>`).join('')}</div>`;
+    let body;
+    if (lecUi.tab === 'plan') body = lecPlan(split);
+    else if (lecUi.tab === 'table') body = lecTable(split);
+    else if (lecUi.tab === 'bracket') body = lecBracket(split);
+    else if (lecUi.tab === 'stats') body = (partial || '') + leagueStats(lecUi.split || '');
+    else body = teamsGrid();
+    // Team links of the shared views point at the LEC team page; here they
+    // open the league's own team view instead.
+    return head + splitChips + body.replace(/href="#\/team\/([^"]+)"/g, 'href="#/lec" data-oteam="$1"')
+      .replace(/data-href="#\/team\/([^"]+)"/g, 'data-oteam="$1"');
+  });
+}
+// Per-player numbers for a league: games, wins, K/D/A, KDA, CS per minute,
+// most played champions. From the same per-game rows the LEC uses.
+function playerTotals(rows) {
+  const by = new Map();
+  for (const g of rows) {
+    const k = g.player || g.ign;
+    let r = by.get(k);
+    if (!r) by.set(k, r = { id: g.player, ign: g.ign, team: g.team, role: g.role, games: 0, wins: 0, k: 0, d: 0, a: 0, cs: 0, sec: 0, champs: {} });
+    r.games++; if (g.win) r.wins++;
+    r.k += g.k; r.d += g.d; r.a += g.a; r.cs += g.cs; r.sec += g.dur || 0;
+    r.champs[g.champ] = (r.champs[g.champ] || 0) + 1;
+    r.team = g.team;   // latest team wins
+  }
+  for (const r of by.values()) {
+    r.kda = (r.k + r.a) / Math.max(1, r.d);
+    r.csm = r.sec ? r.cs / (r.sec / 60) : 0;
+    r.wr = r.games ? r.wins / r.games : 0;
+  }
+  return [...by.values()];
+}
+function leagueStats(split) {
+  const rows = (D.stats.games || []).filter(g => !split || g.tournament === split);
+  if (!rows.length) return card('Statistiken', '<div class="empty">Noch keine Spiele.</div>');
+  let list = playerTotals(rows).filter(r => !lecUi.sRole || r.role === lecUi.sRole).filter(r => r.games >= 3 || !split);
+  const keyOf = { kda: r => r.kda, k: r => r.k / r.games, d: r => -r.d / r.games, a: r => r.a / r.games, csm: r => r.csm, wr: r => r.wr, games: r => r.games };
+  list.sort((x, y) => (keyOf[lecUi.sSort] || keyOf.kda)(y) - (keyOf[lecUi.sSort] || keyOf.kda)(x));
+  const name = r => { const pl = D.P.get(r.id); return pl ? pl.name : String(r.ign || '').replace(/^\S+\s/, ''); };
+  const one = v => (Math.round(v * 10) / 10).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const th = (k, l, cls = 'num') => `<th class="${cls} sortable ${lecUi.sSort === k ? 'on' : ''}" data-ssort="${k}">${l}</th>`;
+  const roles = ['', 'TOP', 'JNG', 'MID', 'BOT', 'SUP'];
+  const tools = `<div class="chips" style="margin-bottom:12px">${roles.map(r => `<button class="chip ${lecUi.sRole === r ? 'on' : ''}" data-srole="${r}">${r || 'Alle Rollen'}</button>`).join('')}</div>`;
+  const body = list.slice(0, 120).map(r => {
+    const top = Object.entries(r.champs).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([c]) => U.champIcon(D, c, 20)).join('');
+    return `<tr><td class="fill"><span class="row" style="gap:8px">${logo(r.team, 20)}<b>${esc(name(r))}</b><span class="dim small">${esc(r.role || '')}</span></span></td>
+      <td class="num">${r.games}</td><td class="num hide-s">${Math.round(r.wr * 100)} %</td>
+      <td class="num">${one(r.k / r.games)} / ${one(r.d / r.games)} / ${one(r.a / r.games)}</td>
+      <td class="num pts">${one(r.kda)}</td><td class="num hide-s">${one(r.csm)}</td><td class="hide-s">${top}</td></tr>`;
+  }).join('');
+  return tools + card(split ? 'Statistiken · ' + esc(splitLabel(split)) : 'Statistiken · ganze Saison',
+    `<div class="tscroll"><table><thead><tr><th>Spieler</th>${th('games', 'Spiele')}${th('wr', 'Siege', 'num hide-s')}<th class="num">K / D / A</th>${th('kda', 'KDA')}${th('csm', 'CS/Min', 'num hide-s')}<th class="hide-s">Champions</th></tr></thead><tbody>${body}</tbody></table></div>`,
+    'Spalte antippen zum Sortieren · im Split ab 3 Spielen');
+}
+function otherTeam(code) {
+  const t = D.T.get(code);
+  if (!t) { lecUi.oteam = ''; return card('Team', '<div class="empty">Team nicht gefunden.</div>'); }
+  const tot = new Map(playerTotals(D.stats.games || []).map(r => [r.id, r]));
+  const one = v => (Math.round(v * 10) / 10).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const ros = '<table><thead><tr><th>Spieler</th><th class="num">Spiele</th><th class="num">KDA</th></tr></thead><tbody>'
+    + (D.players.players || []).filter(x => x.team === code).map(x => {
+      const r = tot.get(x.id);
+      return `<tr><td class="fill"><span class="row" style="gap:8px">${x.photo ? `<img class="ph" src="${esc(x.photo)}" alt="" width="28" height="28" loading="lazy">` : ''}<b>${esc(x.name)}</b><span class="dim small">${esc(x.role)}${x.realName ? ' · ' + esc(x.realName) : ''}</span></span></td>
+        <td class="num">${r ? r.games : 0}</td><td class="num pts">${r ? one(r.kda) : '—'}</td></tr>`;
+    }).join('') + '</tbody></table>';
+  const ev = (D.schedule.events || []).filter(e => e.teams.some(x => x.code === code)).reverse();
+  const res = ev.map(e => `<div class="row" style="padding:11px 16px;border-bottom:1px solid var(--line);justify-content:space-between;flex-wrap:wrap">
+    ${matchLine(e, code)}<span class="dim" style="font-size:12px">${esc(splitLabel(e.tournament))} · ${esc(day(e.start))}</span></div>`).join('');
+  const rec = teamRecord(code);
+  return `<button class="btn sm" data-oteam="" style="margin-bottom:12px">‹ zurück</button>
+    <section class="hero" style="display:flex;align-items:center;gap:24px"><img src="${esc(t.logo)}" alt="" style="width:96px;height:96px;object-fit:contain;position:relative;z-index:1">
+      <div style="position:relative;z-index:1"><div class="eyebrow">${esc(t.code)} · ${esc((D.teams.league || {}).name || '')} ${esc(D.stats.season || '')}</div><h1>${esc(t.name)}</h1><div class="sub">Bilanz <b>${rec.w}–${rec.l}</b> in Serien</div></div></section>
+    <div class="grid g-2">${card('Kader', ros)}${card('Spiele', res.replace(/href="#\/team\/([^"]+)"/g, 'href="#/lec" data-oteam="$1"') || '<div class="empty">—</div>')}</div>`;
 }
 // ── Transferfenster: roster board 2027 + feed of moves, rumours and posts ──
 const ROLE_OF = { Top: 'TOP', Jungle: 'JNG', Mid: 'MID', Bot: 'BOT', Support: 'SUP' };
@@ -1006,9 +1169,9 @@ function lecPlan(split) {
   const next = upcomingEvents().find(e => evs.includes(e));
   const tools = `<div class="row" style="flex-wrap:wrap;gap:10px;margin-bottom:14px">
     <select id="lecTeam"><option value="">Alle Teams</option>${D.teams.teams.map(t => `<option value="${esc(t.code)}" ${lecUi.team === t.code ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select>
-    ${loggedIn() ? `<button class="chip ${lecUi.mine ? 'on' : ''}" id="lecMine">Nur Spiele meiner Spieler</button>` : ''}
+    ${loggedIn() && lecUi.league === 'lec' ? `<button class="chip ${lecUi.mine ? 'on' : ''}" id="lecMine">Nur Spiele meiner Spieler</button>` : ''}
     ${next ? '<a class="btn sm" href="#lec-next" id="lecJump">Zum nächsten Spiel</a>' : ''}
-    <button class="btn sm" id="lecIcs">📅 In Kalender exportieren</button></div>`;
+    ${lecUi.league === 'lec' ? '<button class="btn sm" id="lecIcs">📅 In Kalender exportieren</button>' : ''}</div>`;
   if (!evs.length) return tools + card('Spielplan', '<div class="empty">Keine Spiele — der Spielplan erscheint, sobald Riot ihn veröffentlicht.</div>');
   // group: block -> day
   const blocks = [];
@@ -1222,7 +1385,9 @@ async function gameFrame(gameId, atIso) {
 function liveLeagues() {
   const slug = loggedIn() && EV() ? EV().currentEventSlug() : null;
   const info = slug ? EV().evInfo(slug) : null;
-  return ['lec'].concat(info ? [info.league] : []);
+  // The LEC scores; the others are on the Live page to watch along (no
+  // points - their players belong to nobody). The Live badge stays LEC-only.
+  return ['lec', 'lck', 'lpl', 'lcs', 'lcp', 'cblol-brazil'].concat(info ? [info.league] : []);
 }
 async function loadLive(params) {
   const out = [];
@@ -1232,6 +1397,9 @@ async function loadLive(params) {
     return out;
   }
   const evs = ((await gw('getLive')).schedule.events || []).filter(e => e.state === 'inProgress' && e.type === 'match' && (params.all || (e.league && liveLeagues().includes(e.league.slug))));
+  // LEC first, then the rest in the order above
+  const order = liveLeagues();
+  evs.sort((a, b) => order.indexOf((a.league || {}).slug) - order.indexOf((b.league || {}).slug));
   for (const e of evs) {
     const det = (await gw('getEventDetails', { id: e.match ? e.match.id : e.id })).event;
     const games = ((det.match || {}).games || []).filter(x => x.state === 'inProgress');
@@ -1256,7 +1424,7 @@ function viewLive() {
   const lag = Math.max(0, ...(live.data || []).map(x => x.game.lagMin || 0));
   let h = pageHead('<span class="live-dot"></span>&nbsp; Live-Punkte', 'Live', `<span class="dim" style="font-size:12px">alle 20 s · Stand vor ${lag || '<1'} min (die Live-Daten hängen dem Stream etwas hinterher)</span>`);
   if (live.err) h += `<div class="msg err">Live-Daten nicht ladbar: ${esc(live.err)}</div>`;
-  if (!live.data || !live.data.length) return h + card('Gerade läuft nichts', `<div class="empty">Kein LEC-Spiel live.${upcomingEvents()[0] ? ' Nächstes: ' + esc(dt(upcomingEvents()[0].start)) : ''}</div>`) + seasonFeed();
+  if (!live.data || !live.data.length) return h + card('Gerade läuft nichts', `<div class="empty">Gerade kein Spiel live (LEC, LCK, LPL, LCS, LCP, CBLOL).${upcomingEvents()[0] ? ' Nächstes: ' + esc(dt(upcomingEvents()[0].start)) : ''}</div>`) + seasonFeed();
   const byMgr = {};
   let games = '';
   for (const lg of live.data) {
@@ -1274,7 +1442,10 @@ function viewLive() {
           <td>${U.champIcon(D, m.championId, 24)}</td><td class="num" style="white-space:nowrap">${p.kills}/${p.deaths}/${p.assists}</td>
           <td class="num hide-s">${p.creepScore}</td>${loggedIn() ? `<td class="hide-s">${o ? `<span class="pill gold">${esc(mgrName(o))}</span>` : ''}</td>` : ''}<td class="num pts">${fmt(pts)}</td></tr>`;
       }).join('');
-      const name = team ? `${team.code && D.T.has(team.code) ? logo(team.code, 24) + ' ' : ''}${esc(team.name || team.code)}` : (side === 'blue' ? 'Blaue Seite' : 'Rote Seite');
+      // teams of other leagues are not in the LEC data: the feed's own logo
+      const tlogo = team && (team.code && D.T.has(team.code) ? logo(team.code, 24) + ' '
+        : team.image ? `<img class="tlogo" src="${esc(team.image)}" alt="" width="24" height="24" loading="lazy"> ` : '');
+      const name = team ? `${tlogo}${esc(team.name || team.code)}` : (side === 'blue' ? 'Blaue Seite' : 'Rote Seite');
       return card(name, `<table class="tight"><tbody>${rows}</tbody></table>`, `${fr.totalKills} K · ${(fr.totalGold / 1000).toFixed(1).replace('.', ',')}k · ${fr.towers} T · ${fr.barons} B`);
     };
     games += `<div class="eyebrow" style="margin:6px 0 10px">${esc(lg.league)} ${esc(lg.block)} · Spiel ${lg.number} · ${frame.gameState === 'finished' ? 'beendet' : 'läuft'}</div>
@@ -1338,19 +1509,18 @@ const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 function path() { return ((location.hash || '#/').replace(/^#/, '').split('?')[0]) || '/'; }
 function nav() {
   const liveDot = liveNow.length ? '<span class="live-dot"></span>' : '';
-  if (!loggedIn()) return [['#/', 'Saison', 'home', /^\/?$/], ['#/live', 'Live' + liveDot, 'live', /^\/live/], ['#/lec', 'LEC', 'shield', /^\/(lec|team)/], ['#/spieler', 'Spieler', 'players', /^\/spieler/]];
+  if (!loggedIn()) return [['#/', 'Saison', 'home', /^\/?$/], ['#/live', 'Live' + liveDot, 'live', /^\/live/], ['#/lec', 'Ligen', 'shield', /^\/(lec|team)/], ['#/spieler', 'Spieler', 'players', /^\/spieler/]];
   const draftDone = status() === 'done';
-  if (adminOnly()) return [['#/', 'Übersicht', 'home', /^\/(|chat|rueckblick|ruhmeshalle)$/], ...(draftDone ? [] : [['#/draft', 'Draft' + (status() === 'live' ? '<span class="live-dot"></span>' : ''), 'draft', /^\/draft$/]]),
+  if (adminOnly()) return [['#/', 'Übersicht', 'home', /^\/(|chat|rueckblick|ruhmeshalle|draft)$/],
     ...evNav(), ['#/pickem', 'Pick\'em', evNav().length ? '' : 'book', /^\/pickem/],
-    ['#/live', 'Live' + liveDot, draftDone ? 'live' : '', /^\/live/], ['#/spieler', 'Spieler', 'players', /^\/spieler/], ['#/lec', 'LEC', 'shield', /^\/(lec|team)/]];
+    ['#/live', 'Live' + liveDot, draftDone ? 'live' : '', /^\/live/], ['#/spieler', 'Spieler', 'players', /^\/spieler/], ['#/lec', 'Ligen', 'shield', /^\/(lec|team)/]];
   // Pick'em is always there (tips happen before the split, often before the
   // draft). The phone tab bar holds 6: until the draft is done, Live is only in
   // the desktop nav (no team yet, so nothing personal to watch live).
   const dot = '<span class="live-dot" style="background:var(--gold);animation:none"></span>';
-  const draft = draftDone ? [] : [['#/draft', 'Draft' + (status() === 'live' ? '<span class="live-dot"></span>' : ''), 'draft', /^\/draft$/]];
-  return [['#/', 'Übersicht' + (chatUnread() ? dot : ''), 'home', /^\/(|chat|rueckblick|ruhmeshalle)$/], ['#/mein-team', 'Mein Team' + (pendingForMe() ? dot : ''), 'user', /^\/(mein-team|manager\/.+|transfers)$/],
-    ...draft, ...evNav(), ['#/pickem', 'Pick\'em' + (pickemOpenNow() ? dot : ''), evNav().length ? '' : 'book', /^\/pickem/],
-    ['#/live', 'Live' + liveDot, draftDone ? 'live' : '', /^\/live/], ['#/spieler', 'Spieler', 'players', /^\/spieler/], ['#/lec', 'LEC', 'shield', /^\/(lec|team)/]];
+  return [['#/', 'Übersicht' + (chatUnread() ? dot : ''), 'home', /^\/(|chat|rueckblick|ruhmeshalle|draft)$/], ['#/mein-team', 'Mein Team' + (pendingForMe() ? dot : ''), 'user', /^\/(mein-team|manager\/.+|transfers)$/],
+    ...evNav(), ['#/pickem', 'Pick\'em' + (pickemOpenNow() ? dot : ''), evNav().length ? '' : 'book', /^\/pickem/],
+    ['#/live', 'Live' + liveDot, draftDone ? 'live' : '', /^\/live/], ['#/spieler', 'Spieler', 'players', /^\/spieler/], ['#/lec', 'Ligen', 'shield', /^\/(lec|team)/]];
 }
 function evNav() {
   const slug = EV() && L() ? EV().currentEventSlug() : null;
@@ -1374,9 +1544,11 @@ function chrome() {
   if (D.teams.league && D.teams.league.logo) { $('brandlogo').src = D.teams.league.logo; $('brandlogo').hidden = false; }
   $('footmeta').innerHTML = D.stats.updated ? `Daten: lolesports · Stand ${esc(new Date(D.stats.updated * 1000).toLocaleString('de-DE', { dateStyle: 'short', timeStyle: 'short' }))}${loggedIn() ? ' · <a href="#/chat">Chat</a> · <a href="#/rueckblick">Rückblick</a> · <a href="#/ruhmeshalle">Ruhmeshalle</a> · <a href="#/regeln">Regeln</a>' : ''} · <a href="#/admin">Admin</a>` : '';
   const mine = loggedIn() && status() === 'live' && S.currentPicker(L()) === me();
-  $('turnbar').className = 'turnbar' + (mine ? ' on' : '');
-  $('turnbar').innerHTML = mine ? (p === '/draft' ? 'Du bist dran — wähle deinen Spieler' : 'Du bist dran! <a href="#/draft">Jetzt picken →</a>') : '';
-  const title = { '/event': 'Event', '/chat': 'Chat', '/rueckblick': 'Rückblick', '/ruhmeshalle': 'Ruhmeshalle', '/': loggedIn() ? 'Übersicht' : 'Saison', '/draft': 'Draft', '/spieler': 'Spieler', '/teams': 'Teams', '/regeln': 'Regeln', '/mein-team': 'Mein Team', '/live': 'Live', '/admin': 'Admin', '/transfers': 'Transfers', '/pickem': 'Pick\'em', '/lec': 'LEC' }[p] || '';
+  const draftLive = loggedIn() && L() && status() === 'live' && p !== '/draft';
+  $('turnbar').className = 'turnbar' + (mine || draftLive ? ' on' : '');
+  $('turnbar').innerHTML = mine ? (p === '/draft' ? 'Du bist dran — wähle deinen Spieler' : 'Du bist dran! <a href="#/draft">Jetzt picken →</a>')
+    : draftLive ? '<span class="live-dot"></span> Der Draft läuft. <a href="#/draft">Zum Draft →</a>' : '';
+  const title = { '/event': 'Event', '/chat': 'Chat', '/rueckblick': 'Rückblick', '/ruhmeshalle': 'Ruhmeshalle', '/': loggedIn() ? 'Übersicht' : 'Saison', '/draft': 'Draft', '/spieler': 'Spieler', '/teams': 'Teams', '/regeln': 'Regeln', '/mein-team': 'Mein Team', '/live': 'Live', '/admin': 'Admin', '/transfers': 'Transfers', '/pickem': 'Pick\'em', '/lec': 'Ligen' }[p] || '';
   document.title = (mine ? '▶ Du bist dran · ' : '') + 'LEC Fantasy' + (title ? ' — ' + title : '');
   if (mine && !wasMyTurn) yourTurn();
   wasMyTurn = !!mine;
@@ -1493,8 +1665,16 @@ function bind() {
   on('luSave', 'onclick', () => saveLineup());
   document.querySelectorAll('[data-pk]').forEach(el => el.onchange = () => { (pkForm[el.dataset.pk] = pkForm[el.dataset.pk] || {})[el.dataset.q] = el.value; });
   document.querySelectorAll('[data-pksave]').forEach(b => b.onclick = () => savePickem(b.dataset.pksave));
-  document.querySelectorAll('[data-lectab]').forEach(b => b.onclick = () => { lecUi.tab = b.dataset.lectab; if (path() !== '/lec') location.hash = '#/lec'; else render(); });
+  document.querySelectorAll('[data-lectab]').forEach(b => b.onclick = () => { lecUi.tab = b.dataset.lectab; lecUi.oteam = ''; if (path() !== '/lec') location.hash = '#/lec'; else render(); });
   document.querySelectorAll('[data-lecsplit]').forEach(b => b.onclick = () => { lecUi.split = b.dataset.lecsplit; render(); });
+  document.querySelectorAll('[data-league]').forEach(b => b.onclick = () => {
+    lecUi.league = b.dataset.league; lecUi.split = null; lecUi.team = ''; lecUi.mine = false; lecUi.oteam = '';
+    if (lecUi.tab === 'transfers' || (lecUi.league === 'lec' && lecUi.tab === 'stats')) lecUi.tab = 'plan';
+    render(); scrollTo(0, 0);
+  });
+  document.querySelectorAll('[data-oteam]').forEach(b => b.onclick = ev => { ev.preventDefault(); lecUi.oteam = b.dataset.oteam; render(); scrollTo(0, 0); });
+  document.querySelectorAll('[data-srole]').forEach(b => b.onclick = () => { lecUi.sRole = b.dataset.srole; render(); });
+  document.querySelectorAll('[data-ssort]').forEach(b => b.onclick = () => { lecUi.sSort = b.dataset.ssort; render(); });
   on('lecTeam', 'onchange', e => { lecUi.team = e.target.value; render(); });
   on('lecMine', 'onclick', () => { lecUi.mine = !lecUi.mine; render(); });
   on('lecIcs', 'onclick', () => exportIcs());

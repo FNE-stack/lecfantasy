@@ -51,6 +51,13 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_transfers.py
 
+      # LCK, LPL, LCS, LCP, CBLOL and past LEC seasons - to look at, not to
+      # score. New games are capped per run so a run stays short; a league's
+      # new season is picked up by itself once Riot lists it.
+      - name: Fetch other leagues
+        continue-on-error: true
+        run: python scripts/fetch_leagues.py --max 150
+
       - name: Commit if changed
         run: |
           git config user.name  'lec-fantasy-bot'
@@ -58,6 +65,8 @@ jobs:
           git add data/teams.json data/players.json data/stats.json data/champions.json data/schedule.json data/season.json data/standings.json
           [ -f data/transfers.json ] && git add data/transfers.json
           [ -d data/events ] && git add data/events
+          [ -d data/leagues ] && git add data/leagues
+          [ -d data/archive ] && git add data/archive
           if git diff --staged --quiet; then
             echo "no changes"
             exit 0

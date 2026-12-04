@@ -752,3 +752,11 @@ details[open]>.evstage-s{border-bottom:1px solid var(--line)}
 .tw-sheep:hover{color:var(--text);border-color:#f5b942}
 .tw-sq{font-weight:600;overflow-wrap:anywhere}
 @media (max-width:520px){.tw-stats{gap:6px}.tw-stats>div{padding:10px}.tw-stats b{font-size:20px}.tb-grid{grid-template-columns:1fr;padding:10px}}
+
+/* Ligen: league switcher above the page head, sortable stats columns */
+.league-switch { margin-bottom: 16px; }
+th.sortable { cursor: pointer; user-select: none; }
+th.sortable.on { color: var(--gold-hi, var(--gold)); }
+th.sortable.on::after { content: ' ▾'; }
+
+.league-wait { margin-bottom: 14px; }

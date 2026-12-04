@@ -13,9 +13,10 @@ const S = globalThis.LECScoring;
 let fails = 0;
 const ok = (n, c, m) => { if (c) console.log(`  ok   ${n}: ${m}`); else { fails++; console.log(`  FAIL ${n}: ${m}`); } };
 
-const schedule = JSON.parse(readFileSync(new URL('../data/schedule.json', import.meta.url), 'utf8'));
-const stats = JSON.parse(readFileSync(new URL('../data/stats.json', import.meta.url), 'utf8'));
-const players = JSON.parse(readFileSync(new URL('../data/players.json', import.meta.url), 'utf8'));
+// A played season: the current one may not have a game yet (pre-season).
+const schedule = JSON.parse(readFileSync(new URL('../data/archive/2026/schedule.json', import.meta.url), 'utf8'));
+const stats = JSON.parse(readFileSync(new URL('../data/archive/2026/stats.json', import.meta.url), 'utf8'));
+const players = JSON.parse(readFileSync(new URL('../data/archive/2026/players.json', import.meta.url), 'utf8'));
 const PIDX = new Map((players.players || []).map(p => [p.id, p]));
 
 // a league with one manager holding 2 per role
