@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:42:14+00:00",
+ "updated": "2026-12-05T20:23:14+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -1160,6 +1160,21 @@
   }
  ],
  "rumors": [
+  {
+   "date": "2026-12-05",
+   "player": "GotoOne",
+   "from": "Natus Vincere",
+   "fromTeam": "NAVI",
+   "to": "Fnatic",
+   "toTeam": "FNC",
+   "role": "Assistant Coach",
+   "status": "rumor",
+   "stay": false,
+   "site": "Sheep Esports",
+   "authors": "Brieuc \"LEC Wooloo\" Seeger",
+   "url": "https://www.sheepesports.com/en/articles/gotoone-set-to-join-fnatic-as-assistant-coach-for-lec-2027/en",
+   "sheep": true
+  },
   {
    "date": "2026-11-30",
    "player": "Memento",
