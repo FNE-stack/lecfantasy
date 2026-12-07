@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-07T00:45:36+00:00",
+ "updated": "2026-12-07T16:25:30+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-07",
+   "player": "nuc",
+   "role": "Mid",
+   "staff": false,
+   "status": "",
+   "kind": "leave",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2129969182733140353",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "player": "GrabbZ",
+   "role": "Head Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "FNC",
+   "teamName": "Fnatic",
+   "src": [
+    {
+     "url": "https://x.com/FNATIC/status/2129957804098179360",
+     "label": "Fnatic's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "player": "Odoamne",
@@ -2551,6 +2587,20 @@
   }
  },
  "posts": {
+  "https://x.com/ShiftersGG/status/2129969182733140353": {
+   "author": "Shifters",
+   "handle": "ShiftersGG",
+   "text": "Year after year, you chose to write your story as a player with us, and we are forever grateful for that. This shared journey will remain one of the most memorable in the club’s history.\n\nThank you @Nuclear_int, and best of luck in whatever the future holds for you 💜",
+   "media": true,
+   "when": "December 7, 2026"
+  },
+  "https://x.com/FNATIC/status/2129957804098179360": {
+   "author": "FNATIC",
+   "handle": "FNATIC",
+   "text": "Today, we say goodbye to @GrabbZ_  as our time together comes to an end.\n\nWe want to thank you for your immense efforts and dedication to the teams you were a part of. While we didn’t achieve everything we hoped for together, you’ve been a true leader when we needed it most. You…",
+   "media": true,
+   "when": "December 7, 2026"
+  },
   "https://x.com/Odoamne/status/2128881416876528041": {
    "author": "Andrei Pascu",
    "handle": "Odoamne",
