@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:25:30+00:00",
+ "updated": "2026-12-07T18:27:55+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -34,6 +34,43 @@
     {
      "url": "https://x.com/FNATIC/status/2129957804098179360",
      "label": "Fnatic's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "player": "Wadi",
+   "role": "Head Coach",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2129984462226411848",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Karmine Corp Blue Stars"
+  },
+  {
+   "date": "2026-12-07",
+   "player": "Reha",
+   "role": "Strategic Coach",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2129984462226411848",
+     "label": "Team Vitality's X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -2598,6 +2635,13 @@
    "author": "FNATIC",
    "handle": "FNATIC",
    "text": "Today, we say goodbye to @GrabbZ_  as our time together comes to an end.\n\nWe want to thank you for your immense efforts and dedication to the teams you were a part of. While we didn’t achieve everything we hoped for together, you’ve been a true leader when we needed it most. You…",
+   "media": true,
+   "when": "December 7, 2026"
+  },
+  "https://x.com/TeamVitalityLOL/status/2129984462226411848": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "Our new adventure starts with two seasoned coaches with nothing but greatness in their sights.\n\nWelcome @Wadi_lol and @SKIDIDIPOPOFF to the Hive 🐝\n\n*Pending Riot Approval",
    "media": true,
    "when": "December 7, 2026"
   },
