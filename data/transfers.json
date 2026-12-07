@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:23:14+00:00",
+ "updated": "2026-12-07T00:45:36+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -1134,24 +1134,6 @@
    "src": [
     {
      "url": "https://x.com/G2League/status/2094471063820292507",
-     "label": "G2 Esports' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-08-08",
-   "player": "Kitty",
-   "role": "Co-Streamer",
-   "staff": true,
-   "status": "",
-   "kind": "join",
-   "team": "G2",
-   "teamName": "G2 Esports",
-   "src": [
-    {
-     "url": "https://x.com/g2league/status/2086075114077249702",
      "label": "G2 Esports' X Post",
      "domain": "x.com",
      "sheep": false
@@ -2848,13 +2830,6 @@
    "text": "11 LEC Trophies. First Stand Finals. Countless banger drafts.\n\nThank you for everything @DylanFalcoLoL. See you on the Rift ❤️",
    "media": true,
    "when": "August 31, 2026"
-  },
-  "https://x.com/g2league/status/2086075114077249702": {
-   "author": "G2 League of Legends",
-   "handle": "g2league",
-   "text": "🚨 NEW COSTREAMER 🚨\n\nWelcome (back) @kiittwy to G2 as one of our official costreamers!",
-   "media": true,
-   "when": "August 8, 2026"
   },
   "https://x.com/rostermania_lol/status/2120159939616268509": {
    "author": "Rostermania",
