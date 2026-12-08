@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:27:55+00:00",
+ "updated": "2026-12-08T08:27:34+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -2526,6 +2526,10 @@
    "team": "MKOI",
    "end": "2027-11-16"
   },
+  "BrokenBlade": {
+   "team": "MKOI",
+   "end": "2027-11-15"
+  },
   "Busio": {
    "team": "KC",
    "end": "2027-11-15"
@@ -2540,6 +2544,10 @@
   },
   "Caps": {
    "team": "G2",
+   "end": "2027-11-15"
+  },
+  "Carzzy": {
+   "team": "MKOI",
    "end": "2027-11-15"
   },
   "Czajek": {
@@ -2568,6 +2576,10 @@
   },
   "Ice": {
    "team": "TH",
+   "end": "2027-11-15"
+  },
+  "Jojopyun": {
+   "team": "MKOI",
    "end": "2027-11-15"
   },
   "Kamiloo": {
