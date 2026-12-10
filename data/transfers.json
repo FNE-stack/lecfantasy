@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-09T12:36:08+00:00",
+ "updated": "2026-12-10T18:31:22+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-10",
+   "player": "Razork",
+   "role": "Jungle",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "TH",
+   "teamName": "Team Heretics",
+   "src": [
+    {
+     "url": "https://x.com/HereticsLEC/status/2131063915144532172",
+     "label": "Team Heretics' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Fnatic",
+   "fromTeam": "FNC"
+  },
   {
    "date": "2026-12-07",
    "player": "nuc",
@@ -574,24 +594,6 @@
     {
      "url": "https://x.com/AagieKLZ/status/2123086442750468522",
      "label": "Aagie's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "player": "Razork",
-   "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "FNC",
-   "teamName": "Fnatic",
-   "src": [
-    {
-     "url": "https://x.com/FNATIC/status/2122709529347367398",
-     "label": "Fnatic's X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -2636,6 +2638,13 @@
   }
  },
  "posts": {
+  "https://x.com/HereticsLEC/status/2131063915144532172": {
+   "author": "Heretics LEC",
+   "handle": "HereticsLEC",
+   "text": "𝗛𝗘𝗥𝗘𝗧𝗜𝗖𝗦 𝗥𝗔𝗭𝗢𝗥𝗞 𝟮𝟬𝟮𝟳 🤍#VamosHeretics",
+   "media": true,
+   "when": "December 10, 2026"
+  },
   "https://x.com/ShiftersGG/status/2129969182733140353": {
    "author": "Shifters",
    "handle": "ShiftersGG",
@@ -2782,13 +2791,6 @@
    "text": "Hello! After 6 years in LEC, I’m again a free agent LFT as an analyst\n\n- 4 🥇LEC titles, 9 🥈LEC finals\n- 7 world appearances \n\nOpen for full time / part time / freelance opportunities in all regions\n\nWork samples available under request \n\nContact: darkyelan@gmail.com",
    "media": false,
    "when": "November 18, 2026"
-  },
-  "https://x.com/FNATIC/status/2122709529347367398": {
-   "author": "FNATIC",
-   "handle": "FNATIC",
-   "text": "You were a youngster with endless ambition when you first joined. Now, you leave as a seasoned jungler who will always be part of our story.\n\nThrough every fight & every moment of joy, you gave this team your heart & soul.\n\nThank you, @RazorkLoL. You'll always have a home here 🧡",
-   "media": true,
-   "when": "November 17, 2026"
   },
   "https://x.com/MovistarKOILoL/status/2122695200619254170": {
    "author": "Movistar KOI League of Legends",
