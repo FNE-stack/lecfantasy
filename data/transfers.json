@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:31:22+00:00",
+ "updated": "2026-12-10T20:26:04+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -166,7 +166,8 @@
      "domain": "x.com",
      "sheep": false
     }
-   ]
+   ],
+   "to": "LYON (2024 American Team)"
   },
   {
    "date": "2026-12-02",
