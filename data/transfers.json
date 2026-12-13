@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:34:58+00:00",
+ "updated": "2026-12-13T20:26:50+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -1218,6 +1218,51 @@
   }
  ],
  "rumors": [
+  {
+   "date": "2026-12-13",
+   "player": "Arrow",
+   "from": "Cloud9",
+   "fromTeam": null,
+   "to": "Karmine Corp",
+   "toTeam": "KC",
+   "role": "Assistant Coach",
+   "status": "rumor",
+   "stay": false,
+   "site": "Sheep Esports",
+   "authors": "Brieuc \"LEC Wooloo\" Seeger",
+   "url": "https://www.sheepesports.com/en/articles/sources-zeph-set-to-become-karmine-corp-s-head-coach-for-2027/en",
+   "sheep": true
+  },
+  {
+   "date": "2026-12-13",
+   "player": "Zeph",
+   "from": "Karmine Corp",
+   "fromTeam": "KC",
+   "to": "Karmine Corp",
+   "toTeam": "KC",
+   "role": "Head Coach",
+   "status": "rumor",
+   "stay": true,
+   "site": "Sheep Esports",
+   "authors": "Brieuc \"LEC Wooloo\" Seeger",
+   "url": "https://www.sheepesports.com/en/articles/sources-zeph-set-to-become-karmine-corp-s-head-coach-for-2027/en",
+   "sheep": true
+  },
+  {
+   "date": "2026-12-13",
+   "player": "Karot",
+   "from": "Galions",
+   "fromTeam": null,
+   "to": "Shifters",
+   "toTeam": "SHFT",
+   "role": "Assistant Coach",
+   "status": "rumor",
+   "stay": false,
+   "site": "Sheep Esports",
+   "authors": "Brieuc \"LEC Wooloo\" Seeger",
+   "url": "https://www.sheepesports.com/en/articles/sources-karot-set-to-join-shifters-as-assistant-coach-for-lec-2027/en",
+   "sheep": true
+  },
   {
    "date": "2026-12-05",
    "player": "GotoOne",
