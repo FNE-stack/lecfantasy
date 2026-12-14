@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-13T20:26:50+00:00",
+ "updated": "2026-12-14T12:36:57+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-14",
+   "player": "Anna Baumann",
+   "role": "Chief Executive Officer",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "FNC",
+   "teamName": "Fnatic",
+   "src": [
+    {
+     "url": "https://x.com/FNATIC/status/2132446206156542238",
+     "label": "Fnatic's Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "player": "Jakob Lund Kristensen",
+   "role": "Chief Commercial Officer",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "FNC",
+   "teamName": "Fnatic",
+   "src": [
+    {
+     "url": "https://x.com/FNATIC/status/2132446206156542238",
+     "label": "Fnatic's Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "player": "Razork",
@@ -2684,6 +2720,13 @@
   }
  },
  "posts": {
+  "https://x.com/FNATIC/status/2132446206156542238": {
+   "author": "FNATIC",
+   "handle": "FNATIC",
+   "text": "https://t.co/2Bus3RwtGv",
+   "media": false,
+   "when": "December 14, 2026"
+  },
   "https://x.com/HereticsLEC/status/2131063915144532172": {
    "author": "Heretics LEC",
    "handle": "HereticsLEC",
