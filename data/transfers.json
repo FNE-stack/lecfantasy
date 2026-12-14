@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-14T14:30:23+00:00",
+ "updated": "2026-12-14T18:30:07+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-14",
+   "player": "Targamas",
+   "role": "Support",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2132522001591873816",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "player": "Karl Flores",
@@ -2756,6 +2774,13 @@
   }
  },
  "posts": {
+  "https://x.com/TeamVitalityLOL/status/2132522001591873816": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "He needs no introduction.\n\nBienvenue @Targamas to our LEC 2027 roster 🐝\n\n*Pending Riot approval",
+   "media": true,
+   "when": "December 14, 2026"
+  },
   "https://x.com/FNATIC/status/2132446206156542238": {
    "author": "FNATIC",
    "handle": "FNATIC",
