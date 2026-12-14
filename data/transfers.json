@@ -1,8 +1,44 @@
 {
- "updated": "2026-12-14T12:36:57+00:00",
+ "updated": "2026-12-14T14:30:23+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-14",
+   "player": "Karl Flores",
+   "role": "Investor",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "FNC",
+   "teamName": "Fnatic",
+   "src": [
+    {
+     "url": "https://x.com/FNATIC/status/2132446206156542238",
+     "label": "Fnatic's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "player": "Dave Harris",
+   "role": "Investor",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "FNC",
+   "teamName": "Fnatic",
+   "src": [
+    {
+     "url": "https://x.com/FNATIC/status/2132446206156542238",
+     "label": "Fnatic's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "player": "Anna Baumann",
@@ -15,7 +51,7 @@
    "src": [
     {
      "url": "https://x.com/FNATIC/status/2132446206156542238",
-     "label": "Fnatic's Post",
+     "label": "Fnatic's X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -33,7 +69,7 @@
    "src": [
     {
      "url": "https://x.com/FNATIC/status/2132446206156542238",
-     "label": "Fnatic's Post",
+     "label": "Fnatic's X Post",
      "domain": "x.com",
      "sheep": false
     }
