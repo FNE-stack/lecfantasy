@@ -1,8 +1,27 @@
 {
- "updated": "2026-12-14T18:30:07+00:00",
+ "updated": "2026-12-15T18:32:30+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-15",
+   "player": "Gakgos",
+   "role": "Top",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2132889109647523867",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "FlyQuest"
+  },
   {
    "date": "2026-12-14",
    "player": "Targamas",
@@ -2732,6 +2751,14 @@
    "team": "FNC",
    "end": "2027-11-15"
   },
+  "Lyncas": {
+   "team": "G2",
+   "end": "2028-11-20"
+  },
+  "Mikyx": {
+   "team": "G2",
+   "end": "2027-11-15"
+  },
   "Naak Nako": {
    "team": "VIT",
    "end": "2027-11-15"
@@ -2747,6 +2774,10 @@
   "Rhilech": {
    "team": "NAVI",
    "end": "2027-11-15"
+  },
+  "Rooster": {
+   "team": "G2",
+   "end": "2028-11-20"
   },
   "Serin": {
    "team": "TH",
@@ -2774,6 +2805,13 @@
   }
  },
  "posts": {
+  "https://x.com/TeamVitalityLOL/status/2132889109647523867": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "Here's your hit: the freshest kid on the block.\n\nWelcome @gakgoslol1 to the Hive 🐝\n\n*Pending Riot approval",
+   "media": true,
+   "when": "December 15, 2026"
+  },
   "https://x.com/TeamVitalityLOL/status/2132522001591873816": {
    "author": "Team Vitality League",
    "handle": "TeamVitalityLOL",
