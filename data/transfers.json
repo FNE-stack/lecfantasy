@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:32:30+00:00",
+ "updated": "2026-12-15T22:27:40+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -21,6 +21,24 @@
     }
    ],
    "from": "FlyQuest"
+  },
+  {
+   "date": "2026-12-15",
+   "player": "Milan",
+   "role": "Analyst",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/Milan__J/status/2132864510386192767",
+     "label": "Milan's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
   },
   {
    "date": "2026-12-14",
@@ -2809,6 +2827,13 @@
    "author": "Team Vitality League",
    "handle": "TeamVitalityLOL",
    "text": "Here's your hit: the freshest kid on the block.\n\nWelcome @gakgoslol1 to the Hive 🐝\n\n*Pending Riot approval",
+   "media": true,
+   "when": "December 15, 2026"
+  },
+  "https://x.com/Milan__J/status/2132864510386192767": {
+   "author": "Milan",
+   "handle": "Milan__J",
+   "text": "Time to leave the Hive 🐝\n\nAfter nearly 4 years at @TeamVitality, I'm taking a break from esports at the end of the year to pursue new goals.\n\nWorking for the biggest esports club in France was a dream, and I'm grateful for all the amazing people I met along the way 💛",
    "media": true,
    "when": "December 15, 2026"
   },
