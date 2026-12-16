@@ -1,8 +1,123 @@
 {
- "updated": "2026-12-15T22:27:40+00:00",
+ "updated": "2026-12-16T18:23:49+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-16",
+   "player": "Myrwn",
+   "role": "Top",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "GX",
+   "teamName": "GIANTX",
+   "src": [
+    {
+     "url": "https://x.com/GIANTXLeague/status/2133230972053446670",
+     "label": "GIANTX's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Movistar KOI",
+   "fromTeam": "MKOI"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "Thayger",
+   "role": "Jungle",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "GX",
+   "teamName": "GIANTX",
+   "src": [
+    {
+     "url": "https://x.com/GIANTXLeague/status/2133230972053446670",
+     "label": "GIANTX's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Galions"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "Feisty",
+   "role": "Mid",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "GX",
+   "teamName": "GIANTX",
+   "src": [
+    {
+     "url": "https://x.com/GIANTXLeague/status/2133230972053446670",
+     "label": "GIANTX's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "LØS"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "HARPOON",
+   "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "GX",
+   "teamName": "GIANTX",
+   "src": [
+    {
+     "url": "https://x.com/GIANTXLeague/status/2133230972053446670",
+     "label": "GIANTX's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Galions"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "Piero",
+   "role": "Support",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "GX",
+   "teamName": "GIANTX",
+   "src": [
+    {
+     "url": "https://x.com/GIANTXLeague/status/2133230972053446670",
+     "label": "GIANTX's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Solary"
+  },
+  {
+   "date": "2026-12-16",
+   "player": "Guti",
+   "role": "Mid",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2133253278238425300?s=20",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "T1 Esports Academy"
+  },
   {
    "date": "2026-12-15",
    "player": "Gakgos",
@@ -975,24 +1090,6 @@
    ]
   },
   {
-   "date": "2026-11-14",
-   "player": "Myrwn",
-   "role": "Top",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "MKOI",
-   "teamName": "Movistar KOI",
-   "src": [
-    {
-     "url": "https://x.com/MovistarKOILoL/status/2121637617363980370",
-     "label": "Movistar KOI's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
    "date": "2026-11-13",
    "player": "ISMA",
    "role": "Jungle",
@@ -1788,7 +1885,7 @@
    "to": "GIANTX",
    "toTeam": "GX",
    "role": "Bot",
-   "status": "rumor",
+   "status": "confirmed",
    "stay": false,
    "site": "Sheep Esports",
    "authors": "Marian \"Eros\" Stoica",
@@ -1848,7 +1945,7 @@
    "to": "GIANTX",
    "toTeam": "GX",
    "role": "Top",
-   "status": "rumor",
+   "status": "confirmed",
    "stay": false,
    "site": "Sheep Esports",
    "authors": "Brieuc \"LEC Wooloo\" Seeger",
@@ -2058,7 +2155,7 @@
    "to": "GIANTX",
    "toTeam": "GX",
    "role": "Jungle",
-   "status": "rumor",
+   "status": "confirmed",
    "stay": false,
    "site": "Sheep Esports",
    "authors": "Brieuc \"LEC Wooloo\" Seeger",
@@ -2088,7 +2185,7 @@
    "to": "GIANTX",
    "toTeam": "GX",
    "role": "Mid",
-   "status": "rumor",
+   "status": "confirmed",
    "stay": false,
    "site": "Sheep Esports",
    "authors": "Showtana",
@@ -2583,7 +2680,7 @@
    "to": "GIANTX",
    "toTeam": "GX",
    "role": "Support",
-   "status": "rumor",
+   "status": "confirmed",
    "stay": false,
    "site": "Sheep Esports",
    "authors": "Alejandro \"Anonimotum\" Gomis",
@@ -2823,6 +2920,20 @@
   }
  },
  "posts": {
+  "https://x.com/GIANTXLeague/status/2133230972053446670": {
+   "author": "GIANTX League of Legends",
+   "handle": "GIANTXLeague",
+   "text": "The instructions are finally here. Time to build something special.\n\nIntroducing the GIANTX 2027 LEC roster 💙",
+   "media": true,
+   "when": "December 16, 2026"
+  },
+  "https://x.com/TeamVitalityLOL/status/2133253278238425300?s=20": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "Our new rookie on the midlane is ready to gap everyone.\n\nWelcome @lol_Guti to the Hive 🐝\n\n*Pending Riot approval",
+   "media": true,
+   "when": "December 16, 2026"
+  },
   "https://x.com/TeamVitalityLOL/status/2132889109647523867": {
    "author": "Team Vitality League",
    "handle": "TeamVitalityLOL",
@@ -3058,13 +3169,6 @@
    "author": "GIANTX League of Legends",
    "handle": "GIANTXLeague",
    "text": "El split de verano nos trajo nuevos compañeros de viaje y hoy toca despedirnos de @OscarininXD @Flakked_LoL. \n\nSiempre es especial contar con talento español en el equipo. Gracias por formar parte de GIANTX durante este split y por todos los buenos momentos, el trabajo y el buen…",
-   "media": true,
-   "when": "November 14, 2026"
-  },
-  "https://x.com/MovistarKOILoL/status/2121637617363980370": {
-   "author": "Movistar KOI League of Legends",
-   "handle": "MovistarKOILoL",
-   "text": "Tres años llenos de alegrías, gritos y momentos que se quedarán con nosotros para siempre.\n\nHa sido un orgullo tenerte defendiendo nuestros colores y siendo parte de nuestra historia.\n\nGracias por todo, Myrwn. Esta siempre será tu casa 💜",
    "media": true,
    "when": "November 14, 2026"
   },
