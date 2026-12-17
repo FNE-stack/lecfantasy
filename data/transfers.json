@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-16T18:23:49+00:00",
+ "updated": "2026-12-17T18:24:28+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-17",
+   "player": "Jopa",
+   "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2133616010255118762",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "SK Gaming",
+   "fromTeam": "SK"
+  },
   {
    "date": "2026-12-16",
    "player": "Myrwn",
@@ -110,7 +130,7 @@
    "teamName": "Team Vitality",
    "src": [
     {
-     "url": "https://x.com/TeamVitalityLOL/status/2133253278238425300?s=20",
+     "url": "https://x.com/TeamVitalityLOL/status/2133253278238425300",
      "label": "Team Vitality's X Post",
      "domain": "x.com",
      "sheep": false
@@ -967,24 +987,6 @@
    "date": "2026-11-16",
    "player": "Skeanz",
    "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "SK",
-   "teamName": "SK Gaming",
-   "src": [
-    {
-     "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
-     "label": "SK Gaming's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "player": "Jopa",
-   "role": "Bot",
    "staff": false,
    "status": "",
    "kind": "leave",
@@ -2920,6 +2922,13 @@
   }
  },
  "posts": {
+  "https://x.com/TeamVitalityLOL/status/2133616010255118762": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "We were on a break...\n\nWELCOME HOME @ADCJopa  💛",
+   "media": true,
+   "when": "December 17, 2026"
+  },
   "https://x.com/GIANTXLeague/status/2133230972053446670": {
    "author": "GIANTX League of Legends",
    "handle": "GIANTXLeague",
@@ -2927,7 +2936,7 @@
    "media": true,
    "when": "December 16, 2026"
   },
-  "https://x.com/TeamVitalityLOL/status/2133253278238425300?s=20": {
+  "https://x.com/TeamVitalityLOL/status/2133253278238425300": {
    "author": "Team Vitality League",
    "handle": "TeamVitalityLOL",
    "text": "Our new rookie on the midlane is ready to gap everyone.\n\nWelcome @lol_Guti to the Hive 🐝\n\n*Pending Riot approval",
