@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:23:58+00:00",
+ "updated": "2026-12-18T20:23:33+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -102,6 +102,26 @@
    ],
    "from": "Fnatic",
    "fromTeam": "FNC"
+  },
+  {
+   "date": "2026-12-18",
+   "player": "Sheo",
+   "role": "Jungle",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "VIT",
+   "teamName": "Team Vitality",
+   "src": [
+    {
+     "url": "https://x.com/TeamVitalityLOL/status/2133978844256219330",
+     "label": "Team Vitality's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Shifters",
+   "fromTeam": "SHFT"
   },
   {
    "date": "2026-12-17",
@@ -764,30 +784,6 @@
    ],
    "from": "SK Gaming",
    "fromTeam": "SK"
-  },
-  {
-   "date": "2026-11-25",
-   "player": "Sheo",
-   "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "SHFT",
-   "teamName": "Shifters",
-   "src": [
-    {
-     "url": "https://x.com/ShiftersGG/status/2125605445926559877",
-     "label": "Shifters' X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/ShiftersGG/status/2125650727565447233",
-     "label": "Shifters' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
   },
   {
    "date": "2026-11-24",
@@ -1526,6 +1522,21 @@
   }
  ],
  "rumors": [
+  {
+   "date": "2026-12-18",
+   "player": "Flakked",
+   "from": "GIANTX",
+   "fromTeam": "GX",
+   "to": "Movistar KOI Fénix",
+   "toTeam": null,
+   "role": "Bot",
+   "status": "rumor",
+   "stay": false,
+   "site": "Sheep Esports",
+   "authors": "Marian \"Eros\" Stoica",
+   "url": "https://www.sheepesports.com/en/articles/sources-flakked-set-to-join-movistar-koi-fenix-for-the-2027-season/en",
+   "sheep": true
+  },
   {
    "date": "2026-12-13",
    "player": "Arrow",
@@ -3011,6 +3022,13 @@
    "media": true,
    "when": "December 18, 2026"
   },
+  "https://x.com/TeamVitalityLOL/status/2133978844256219330": {
+   "author": "Team Vitality League",
+   "handle": "TeamVitalityLOL",
+   "text": "The pièce de résistance.\n\nBienvenue to the team @Sheo_lol  🐝\n\n*Pending Riot Approval",
+   "media": true,
+   "when": "December 18, 2026"
+  },
   "https://x.com/TeamVitalityLOL/status/2133616010255118762": {
    "author": "Team Vitality League",
    "handle": "TeamVitalityLOL",
@@ -3143,13 +3161,6 @@
    "text": "We let Caps choose our 2027 Roster 🐐\n\nWelcome to G2 @lyncaslol and @SHFT_Rooster and welcome back @mikyx and @mithygg!",
    "media": true,
    "when": "November 30, 2026"
-  },
-  "https://x.com/ShiftersGG/status/2125605445926559877": {
-   "author": "Shifters",
-   "handle": "ShiftersGG",
-   "text": "From Korea to Europe, you took on the challenge of starting your Tier 1 journey with us as a rookie.  \n\nIt's been a pleasure watching you grow, both as a player and as a person.  \n\nThank you, Rooster 🫶",
-   "media": true,
-   "when": "November 25, 2026"
   },
   "https://x.com/BNKFEARXLoL/status/2125137594619138554": {
    "author": "BNK FEARX LoL",
