@@ -1,8 +1,108 @@
 {
- "updated": "2026-12-18T14:24:06+00:00",
+ "updated": "2026-12-18T16:23:58+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-18",
+   "player": "Kryze",
+   "role": "Top",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "SK",
+   "teamName": "SK Gaming",
+   "src": [
+    {
+     "url": "https://x.com/SKGamingLeague/status/2133941383278846298",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/SKGamingLeague/status/2133941674112102844",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Solary"
+  },
+  {
+   "date": "2026-12-18",
+   "player": "Zicssi",
+   "role": "Jungle",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "SK",
+   "teamName": "SK Gaming",
+   "src": [
+    {
+     "url": "https://x.com/SKGamingLeague/status/2133941383278846298",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/SKGamingLeague/status/2133941674112102844",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Solary"
+  },
+  {
+   "date": "2026-12-18",
+   "player": "3XA",
+   "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "SK",
+   "teamName": "SK Gaming",
+   "src": [
+    {
+     "url": "https://x.com/SKGamingLeague/status/2133941383278846298",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/SKGamingLeague/status/2133941674112102844",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "player": "Lospa",
+   "role": "Support",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "SK",
+   "teamName": "SK Gaming",
+   "src": [
+    {
+     "url": "https://x.com/SKGamingLeague/status/2133941383278846298",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/SKGamingLeague/status/2133941674112102844",
+     "label": "SK Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Fnatic",
+   "fromTeam": "FNC"
+  },
   {
    "date": "2026-12-17",
    "player": "Jopa",
@@ -770,24 +870,6 @@
     }
    ],
    "to": "Shopify Rebellion"
-  },
-  {
-   "date": "2026-11-19",
-   "player": "Lospa",
-   "role": "Support",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "FNC",
-   "teamName": "Fnatic",
-   "src": [
-    {
-     "url": "https://x.com/FNATIC/status/2123415716074295744",
-     "label": "Fnatic's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
   },
   {
    "date": "2026-11-18",
@@ -2922,6 +3004,13 @@
   }
  },
  "posts": {
+  "https://x.com/SKGamingLeague/status/2133941383278846298": {
+   "author": "SK Gaming League of Legends",
+   "handle": "SKGamingLeague",
+   "text": "It’s time to welcome our 2027 #LEC roster!\n\n ⛪ @KryzeLoL\n 🧢 @zicssiflay\n 🎫 @SlowwQ\n🦸‍♂️ @3XA_LOL \n📻 @LospalolKR",
+   "media": true,
+   "when": "December 18, 2026"
+  },
   "https://x.com/TeamVitalityLOL/status/2133616010255118762": {
    "author": "Team Vitality League",
    "handle": "TeamVitalityLOL",
@@ -3089,13 +3178,6 @@
    "text": "Coach émérite de renommée mondiale, il a su sublimer nos talents et guider notre saison d'une main de maître.\n\nMerci pour cette saison coach @Reapered , on te souhaite le meilleur pour la suite de ta carrière 💙",
    "media": true,
    "when": "November 20, 2026"
-  },
-  "https://x.com/FNATIC/status/2123415716074295744": {
-   "author": "FNATIC",
-   "handle": "FNATIC",
-   "text": "You joined the Black and Orange as an LEC rookie, ready to take on the challenge. Throughout the year, you showed us hard work, dedication, and perseverance that inspired us all. Now, it's time for you to take on a new adventure.\n\nThank you, @LospalolKR. We wish you the best 🧡",
-   "media": true,
-   "when": "November 19, 2026"
   },
   "https://x.com/KarmineCorp/status/2123099633605820432": {
    "author": "Karmine Corp",
