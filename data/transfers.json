@@ -1,8 +1,27 @@
 {
- "updated": "2026-12-18T20:23:33+00:00",
+ "updated": "2026-12-19T22:22:57+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-19",
+   "player": "Trymbi",
+   "role": "Support",
+   "staff": false,
+   "status": "",
+   "kind": "leave",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/paiNGamingBR/status/2134401537975996608",
+     "label": "paiN Gaming's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "to": "paiN Gaming"
+  },
   {
    "date": "2026-12-18",
    "player": "Kryze",
@@ -3015,6 +3034,13 @@
   }
  },
  "posts": {
+  "https://x.com/paiNGamingBR/status/2134401537975996608": {
+   "author": "paiN Gaming",
+   "handle": "paiNGamingBR",
+   "text": "TRYMBI É DA TRADIÇÃO 🔻\n\nAdrian \"Trymbi\" Trybus traz muita experiência e o perfil de liderança para a nova lineup cheia de jovens talentos.\n\nBEM-VINDO, @trymbilol!",
+   "media": true,
+   "when": "December 19, 2026"
+  },
   "https://x.com/SKGamingLeague/status/2133941383278846298": {
    "author": "SK Gaming League of Legends",
    "handle": "SKGamingLeague",
