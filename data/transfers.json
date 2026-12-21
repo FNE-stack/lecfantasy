@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:23:35+00:00",
+ "updated": "2026-12-21T18:25:54+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -109,6 +109,108 @@
    "team": "SHFT",
    "teamName": "Shifters",
    "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135058011982872656",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135013252379591066",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "player": "Cabochard",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135058011982872656",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135013252379591066",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "player": "Jujutw0",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135058011982872656",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135013252379591066",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "player": "Mew",
+   "role": "Performance Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135058011982872656",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135013252379591066",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "player": "Arces",
+   "role": "Analyst",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135058011982872656",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
     {
      "url": "https://x.com/ShiftersGG/status/2135013252379591066",
      "label": "Shifters' X Post",
@@ -1522,78 +1624,6 @@
     {
      "url": "https://x.com/Zuza_PsyOps/status/2117595334268379225",
      "label": "Shiji mm's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-10-26",
-   "player": "Serin",
-   "role": "Mid",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "TH",
-   "teamName": "Team Heretics",
-   "src": [
-    {
-     "url": "https://x.com/HereticsLEC/status/2114749355253022721",
-     "label": "Team Heretics' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "player": "ProbablyME",
-   "role": "Data Analyst",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "SK",
-   "teamName": "SK Gaming",
-   "src": [
-    {
-     "url": "https://x.com/ProbablyMEbut/status/2113948622660514044",
-     "label": "Proba's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-09-28",
-   "player": "Stend",
-   "role": "Support",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "SHFT",
-   "teamName": "Shifters",
-   "src": [
-    {
-     "url": "https://x.com/Stend_lol/status/2104595334106104250",
-     "label": "Stend's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-08-31",
-   "player": "Dylan Falco",
-   "role": "Head Coach",
-   "staff": true,
-   "status": "inactive",
-   "kind": "leave",
-   "team": "G2",
-   "teamName": "G2 Esports",
-   "src": [
-    {
-     "url": "https://x.com/G2League/status/2094471063820292507",
-     "label": "G2 Esports' X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -3108,10 +3138,10 @@
    "media": true,
    "when": "December 21, 2026"
   },
-  "https://x.com/ShiftersGG/status/2135013252379591066": {
+  "https://x.com/ShiftersGG/status/2135058011982872656": {
    "author": "Shifters",
    "handle": "ShiftersGG",
-   "text": "From the Academy to the LEC, you've been an important part of our journey.\n\nThank you, MenQ, for your dedication, hard work and everything you've brought to the team throughout the years.\n\nWe wish you nothing but the best for your next chapter 💜",
+   "text": "Today, we say goodbye to the remaining members of our 2026 coaching staff.\n\nA huge thank you to Arces, Juju, Cabo and Mew for all the work they've put in behind the scenes.\n\nBest of luck to all of you in your next adventures! 💜",
    "media": true,
    "when": "December 21, 2026"
   },
@@ -3422,34 +3452,6 @@
    "text": "It's time to say \"goodbye\" and \"see you around\" to @natusvincere after two incredible years. 💛🖤\n\nJoining NAVI was a dream come true in esports, and looking back, I'm so grateful for everything this chapter has brought me. Working alongside incredible teams, players and coaches…",
    "media": true,
    "when": "November 3, 2026"
-  },
-  "https://x.com/HereticsLEC/status/2114749355253022721": {
-   "author": "Heretics LEC",
-   "handle": "HereticsLEC",
-   "text": "Today we part ways with Serin.\n\nIt was an honour to bring you to the LEC and share your first season on the big stage.\n\nThank you, and best of luck in your future endeavours @Serinlol 🤍#VamosHeretics",
-   "media": true,
-   "when": "October 26, 2026"
-  },
-  "https://x.com/ProbablyMEbut/status/2113948622660514044": {
-   "author": "Proba",
-   "handle": "ProbablyMEbut",
-   "text": "LFT DATA ANALYST - LEC / LCS\n\nAfter a year working with @SKGamingLeague  and @SolaryTV , being only my 2nd year as an analyst, I am exploring my options for next year. \nLooking for any worlds qualifying league, but open to discuss any offers, looking for paid projects only.\n\nI am…",
-   "media": true,
-   "when": "October 24, 2026"
-  },
-  "https://x.com/Stend_lol/status/2104595334106104250": {
-   "author": "Stend",
-   "handle": "Stend_lol",
-   "text": "Hello again, you probably didn't expect this after my last tweet, but I've been thinking a lot and I've officially decided to retire as a player.  \n\nI've been playing full time for 7 years now, and my relationship with the game has changed. I know I could still be playing but I…",
-   "media": true,
-   "when": "September 28, 2026"
-  },
-  "https://x.com/G2League/status/2094471063820292507": {
-   "author": "G2 League of Legends",
-   "handle": "G2League",
-   "text": "11 LEC Trophies. First Stand Finals. Countless banger drafts.\n\nThank you for everything @DylanFalcoLoL. See you on the Rift ❤️",
-   "media": true,
-   "when": "August 31, 2026"
   },
   "https://x.com/rostermania_lol/status/2120159939616268509": {
    "author": "Rostermania",
