@@ -1,8 +1,27 @@
 {
- "updated": "2026-12-21T18:25:54+00:00",
+ "updated": "2026-12-22T14:24:01+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-22",
+   "player": "Kamiloo",
+   "role": "Mid",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135359855410176142",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Forsaken (Polish Team)"
+  },
   {
    "date": "2026-12-21",
    "player": "Jackies",
@@ -1610,24 +1629,6 @@
      "sheep": false
     }
    ]
-  },
-  {
-   "date": "2026-11-03",
-   "player": "Shiji mm",
-   "role": "Performance Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "NAVI",
-   "teamName": "Natus Vincere",
-   "src": [
-    {
-     "url": "https://x.com/Zuza_PsyOps/status/2117595334268379225",
-     "label": "Shiji mm's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
   }
  ],
  "rumors": [
@@ -3124,6 +3125,13 @@
   }
  },
  "posts": {
+  "https://x.com/ShiftersGG/status/2135359855410176142": {
+   "author": "Shifters",
+   "handle": "ShiftersGG",
+   "text": "Back in the LEC, with the same smile and even bigger ambitions.\n\nWelcome to SHIFTERS, Kamiloo! 🫶",
+   "media": true,
+   "when": "December 22, 2026"
+  },
   "https://x.com/HereticsLEC/status/2135035066786926844": {
    "author": "Heretics LEC",
    "handle": "HereticsLEC",
@@ -3445,13 +3453,6 @@
    "text": "When I started off in 2024 I had just watched G2 get eliminated by BLG from worlds after working as an individual coach for Yike. From that day onward I set out with a goal to beat the asian teams and help a team get there\n\nI was offered a position with G2 as assistant coach…",
    "media": false,
    "when": "November 4, 2026"
-  },
-  "https://x.com/Zuza_PsyOps/status/2117595334268379225": {
-   "author": "Zuzanna Hejduk-Mostowy",
-   "handle": "Zuza_PsyOps",
-   "text": "It's time to say \"goodbye\" and \"see you around\" to @natusvincere after two incredible years. 💛🖤\n\nJoining NAVI was a dream come true in esports, and looking back, I'm so grateful for everything this chapter has brought me. Working alongside incredible teams, players and coaches…",
-   "media": true,
-   "when": "November 3, 2026"
   },
   "https://x.com/rostermania_lol/status/2120159939616268509": {
    "author": "Rostermania",
