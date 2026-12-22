@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:25:18+00:00",
+ "updated": "2026-12-22T20:24:21+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -14,13 +14,13 @@
    "teamName": "Shifters",
    "src": [
     {
-     "url": "https://x.com/ShiftersGG/status/2135359855410176142",
+     "url": "https://x.com/ShiftersGG/status/2135450648204226816",
      "label": "Shifters' X Post",
      "domain": "x.com",
      "sheep": false
     },
     {
-     "url": "https://x.com/ShiftersGG/status/2135405476095652094",
+     "url": "https://x.com/ShiftersGG/status/2135359855410176142",
      "label": "Shifters' X Post",
      "domain": "x.com",
      "sheep": false
@@ -39,13 +39,13 @@
    "teamName": "Shifters",
    "src": [
     {
-     "url": "https://x.com/ShiftersGG/status/2135359855410176142",
+     "url": "https://x.com/ShiftersGG/status/2135450648204226816",
      "label": "Shifters' X Post",
      "domain": "x.com",
      "sheep": false
     },
     {
-     "url": "https://x.com/ShiftersGG/status/2135405476095652094",
+     "url": "https://x.com/ShiftersGG/status/2135359855410176142",
      "label": "Shifters' X Post",
      "domain": "x.com",
      "sheep": false
@@ -53,6 +53,32 @@
    ],
    "from": "Team Vitality",
    "fromTeam": "VIT"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Daglas",
+   "role": "Jungle",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135450648204226816",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135359855410176142",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Team Heretics",
+   "fromTeam": "TH"
   },
   {
    "date": "2026-12-21",
@@ -1171,24 +1197,6 @@
     }
    ],
    "to": "Solary"
-  },
-  {
-   "date": "2026-11-18",
-   "player": "Daglas",
-   "role": "Jungle",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "TH",
-   "teamName": "Team Heretics",
-   "src": [
-    {
-     "url": "https://x.com/HereticsLEC/status/2123083824045371622",
-     "label": "Team Heretics' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
   },
   {
    "date": "2026-11-18",
@@ -3139,10 +3147,10 @@
   }
  },
  "posts": {
-  "https://x.com/ShiftersGG/status/2135359855410176142": {
+  "https://x.com/ShiftersGG/status/2135450648204226816": {
    "author": "Shifters",
    "handle": "ShiftersGG",
-   "text": "Back in the LEC, with the same smile and even bigger ambitions.\n\nWelcome to SHIFTERS, Kamiloo! 🫶",
+   "text": "Ready to make his mark once again.\n\nWelcome to SHIFTERS, Daglas! 💜",
    "media": true,
    "when": "December 22, 2026"
   },
@@ -3353,13 +3361,6 @@
    "author": "Solary",
    "handle": "SolaryTV",
    "text": "On a eu 1 Boukada pour le prix de 0 Boukada, c'est le casse du siècle.\n\nPas besoin de présentation pour un joueur que tout le monde connaît aussi bien en France qu'en Europe !\n\nBienvenue à @Boukadaaa qui est officiellement le jungler de l'équipe Solary League of Legends 2027.…",
-   "media": true,
-   "when": "November 18, 2026"
-  },
-  "https://x.com/HereticsLEC/status/2123083824045371622": {
-   "author": "Heretics LEC",
-   "handle": "HereticsLEC",
-   "text": "From Superliga to LES and all the way to the LEC.\n\nThank you for everything, Daglas 🤍\n\n9️⃣0️⃣ games\n1️⃣8️⃣1️⃣ maps\n5️⃣7️⃣ Ws\n🏆 Superliga Winter 2025\n🏆 LES Spring 2026\n🥈 EMEA Masters finalist#ThankYouDaglas #VamosHeretics",
    "media": true,
    "when": "November 18, 2026"
   },
