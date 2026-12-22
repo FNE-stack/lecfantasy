@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:24:01+00:00",
+ "updated": "2026-12-22T16:25:18+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -18,9 +18,41 @@
      "label": "Shifters' X Post",
      "domain": "x.com",
      "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135405476095652094",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
     }
    ],
    "from": "Forsaken (Polish Team)"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Fleshy",
+   "role": "Support",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135359855410176142",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135405476095652094",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Team Vitality",
+   "fromTeam": "VIT"
   },
   {
    "date": "2026-12-21",
@@ -1328,24 +1360,6 @@
     {
      "url": "https://x.com/SKGamingLeague/status/2122352896175985025",
      "label": "SK Gaming's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "player": "Fleshy",
-   "role": "Support",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2122366838302491015",
-     "label": "Team Vitality's X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -3388,13 +3402,6 @@
    "author": "SK Gaming League of Legends",
    "handle": "SKGamingLeague",
    "text": "From the power of the unction to frustratingly insane Riftbound pulls, there have been so many great moments with you we will forever look back on fondly 💜\n\nThank you for your contributions to the team and to SK this year, stay amazing @wunderlol @Skeanz_lol @LIDERlol @ADCJopa…",
-   "media": true,
-   "when": "November 16, 2026"
-  },
-  "https://x.com/TeamVitalityLOL/status/2122366838302491015": {
-   "author": "Team Vitality League",
-   "handle": "TeamVitalityLOL",
-   "text": "From our academy to the international stage, thank you @fleshyylol for proudly representing us for the past two years 💛\n\nWe’re grateful for your dedication and commitment to the team, and wish you the best in the future 🐝",
    "media": true,
    "when": "November 16, 2026"
   },
