@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:24:21+00:00",
+ "updated": "2026-12-23T08:26:20+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -79,6 +79,54 @@
    ],
    "from": "Team Heretics",
    "fromTeam": "TH"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Adam",
+   "role": "Top",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [],
+   "from": "ZYB Esport"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "SamD",
+   "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [],
+   "from": "Natus Vincere",
+   "fromTeam": "NAVI"
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Edward",
+   "role": "Head Coach",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": []
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Karot",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [],
+   "from": "Galions"
   },
   {
    "date": "2026-12-21",
@@ -1261,30 +1309,6 @@
   },
   {
    "date": "2026-11-17",
-   "player": "SamD",
-   "role": "Bot",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "NAVI",
-   "teamName": "Natus Vincere",
-   "src": [
-    {
-     "url": "https://x.com/NAVILeague/status/2122721431242813879",
-     "label": "Natus Vincere's X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/NAVILeague/status/2122745331272290756",
-     "label": "Natus Vincere's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "player": "FIESTA",
    "role": "Mid",
    "staff": false,
@@ -1592,61 +1616,6 @@
     {
      "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
      "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-06",
-   "player": "Way",
-   "role": "Support",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "TH",
-   "teamName": "Team Heretics",
-   "src": [
-    {
-     "url": "https://x.com/HereticsLEC/status/2118761942219120827",
-     "label": "Team Heretics' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ],
-   "to": "Hanwha Life Esports Challengers"
-  },
-  {
-   "date": "2026-11-05",
-   "player": "Perkz",
-   "role": "Head Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "G2",
-   "teamName": "G2 Esports",
-   "src": [
-    {
-     "url": "https://x.com/G2esports/status/2118335170784985252",
-     "label": "G2 Esports' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-04",
-   "player": "Memento",
-   "role": "Assistant Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "G2",
-   "teamName": "G2 Esports",
-   "src": [
-    {
-     "url": "https://x.com/MementoLoL/status/2118024249558360078",
-     "label": "Memento's X Post",
      "domain": "x.com",
      "sheep": false
     }
@@ -3021,6 +2990,10 @@
   }
  ],
  "contracts": {
+  "Adam": {
+   "team": "SHFT",
+   "end": "2027-11-15"
+  },
   "Alvaro": {
    "team": "MKOI",
    "end": "2027-11-16"
@@ -3065,9 +3038,29 @@
    "team": "FNC",
    "end": "2027-11-15"
   },
+  "Feisty": {
+   "team": "GX",
+   "end": "2027-11-15"
+  },
+  "Fleshy": {
+   "team": "SHFT",
+   "end": "2027-11-15"
+  },
+  "Gakgos": {
+   "team": "VIT",
+   "end": "2028-11-20"
+  },
+  "Guti": {
+   "team": "VIT",
+   "end": "2027-11-15"
+  },
   "Hans Sama": {
    "team": "G2",
    "end": "2028-11-20"
+  },
+  "HARPOON": {
+   "team": "GX",
+   "end": "2027-11-15"
   },
   "Hype": {
    "team": "TH",
@@ -3080,6 +3073,10 @@
   "Jojopyun": {
    "team": "MKOI",
    "end": "2027-11-15"
+  },
+  "Jopa": {
+   "team": "VIT",
+   "end": "2028-11-20"
   },
   "Kamiloo": {
    "team": "TH",
@@ -3101,12 +3098,20 @@
    "team": "G2",
    "end": "2027-11-15"
   },
+  "Myrwn": {
+   "team": "GX",
+   "end": "2027-11-15"
+  },
   "Naak Nako": {
    "team": "VIT",
    "end": "2027-11-15"
   },
   "Parus": {
    "team": "NAVI",
+   "end": "2027-11-15"
+  },
+  "Piero": {
+   "team": "GX",
    "end": "2027-11-15"
   },
   "Poby": {
@@ -3121,8 +3126,16 @@
    "team": "G2",
    "end": "2028-11-20"
   },
+  "SamD": {
+   "team": "SHFT",
+   "end": "2027-11-15"
+  },
   "Serin": {
    "team": "TH",
+   "end": "2027-11-15"
+  },
+  "Sheo": {
+   "team": "VIT",
    "end": "2027-11-15"
   },
   "SkewMond": {
@@ -3132,6 +3145,14 @@
   "SlowQ": {
    "team": "SK",
    "end": "2027-11-15"
+  },
+  "Targamas": {
+   "team": "VIT",
+   "end": "2027-11-15"
+  },
+  "Thayger": {
+   "team": "GX",
+   "end": "2028-11-20"
   },
   "Tracyn": {
    "team": "TH",
@@ -3440,27 +3461,6 @@
    "text": "Today we part ways with @MadLadPad and Arvindir.\n\nThank you Pad for your years at Vitality, and the efforts and hard work you’ve put in day after day. We’re grateful to have been with you, as our head coach, to our first international since 2018 💛\n\nThank you Arvindir for your…",
    "media": true,
    "when": "November 9, 2026"
-  },
-  "https://x.com/HereticsLEC/status/2118761942219120827": {
-   "author": "Heretics LEC",
-   "handle": "HereticsLEC",
-   "text": "Today we part ways with @Way___02\n\nIt’s been a pleasure to have you with us during these past splits. Best of luck in your next chapter 🤍#VamosHeretics",
-   "media": true,
-   "when": "November 6, 2026"
-  },
-  "https://x.com/G2esports/status/2118335170784985252": {
-   "author": "G2 Esports",
-   "handle": "G2esports",
-   "text": "",
-   "media": true,
-   "when": "November 5, 2026"
-  },
-  "https://x.com/MementoLoL/status/2118024249558360078": {
-   "author": "G2 Memento",
-   "handle": "MementoLoL",
-   "text": "When I started off in 2024 I had just watched G2 get eliminated by BLG from worlds after working as an individual coach for Yike. From that day onward I set out with a goal to beat the asian teams and help a team get there\n\nI was offered a position with G2 as assistant coach…",
-   "media": false,
-   "when": "November 4, 2026"
   },
   "https://x.com/rostermania_lol/status/2120159939616268509": {
    "author": "Rostermania",
