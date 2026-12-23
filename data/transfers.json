@@ -1,8 +1,33 @@
 {
- "updated": "2026-12-23T16:24:24+00:00",
+ "updated": "2026-12-23T22:23:42+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-23",
+   "player": "Adam",
+   "role": "Top",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135798955669680138",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135753150300586304",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "ZYB Esport"
+  },
   {
    "date": "2026-12-23",
    "player": "SamD",
@@ -14,7 +39,13 @@
    "teamName": "Shifters",
    "src": [
     {
-     "url": "https://x.com/ShiftersGG/status/2135753150300586304?s=20",
+     "url": "https://x.com/ShiftersGG/status/2135798955669680138",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2135753150300586304",
      "label": "Shifters' X Post",
      "domain": "x.com",
      "sheep": false
@@ -1590,30 +1621,6 @@
      "sheep": false
     }
    ]
-  },
-  {
-   "date": "2026-11-09",
-   "player": "Garih",
-   "role": "Assistant Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
   }
  ],
  "rumors": [
@@ -3162,10 +3169,10 @@
   }
  },
  "posts": {
-  "https://x.com/ShiftersGG/status/2135753150300586304?s=20": {
+  "https://x.com/ShiftersGG/status/2135798955669680138": {
    "author": "Shifters",
    "handle": "ShiftersGG",
-   "text": "Every team needs a carry. Here's ours.\n\nSamD joins the Shift! 🫰",
+   "text": "New colors. Same GODS.\n\nWelcome back, Adam. 🫰",
    "media": true,
    "when": "December 23, 2026"
   },
