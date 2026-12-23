@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-23T08:26:20+00:00",
+ "updated": "2026-12-23T16:24:24+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-23",
+   "player": "SamD",
+   "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2135753150300586304?s=20",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Natus Vincere",
+   "fromTeam": "NAVI"
+  },
   {
    "date": "2026-12-22",
    "player": "Kamiloo",
@@ -98,12 +118,10 @@
    "role": "Bot",
    "staff": false,
    "status": "",
-   "kind": "move",
+   "kind": "join",
    "team": "SHFT",
    "teamName": "Shifters",
-   "src": [],
-   "from": "Natus Vincere",
-   "fromTeam": "NAVI"
+   "src": []
   },
   {
    "date": "2026-12-22",
@@ -1576,30 +1594,6 @@
   {
    "date": "2026-11-09",
    "player": "Garih",
-   "role": "Assistant Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "player": "Hansen",
    "role": "Assistant Coach",
    "staff": true,
    "status": "",
@@ -3168,6 +3162,13 @@
   }
  },
  "posts": {
+  "https://x.com/ShiftersGG/status/2135753150300586304?s=20": {
+   "author": "Shifters",
+   "handle": "ShiftersGG",
+   "text": "Every team needs a carry. Here's ours.\n\nSamD joins the Shift! 🫰",
+   "media": true,
+   "when": "December 23, 2026"
+  },
   "https://x.com/ShiftersGG/status/2135450648204226816": {
    "author": "Shifters",
    "handle": "ShiftersGG",
