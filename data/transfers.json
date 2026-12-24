@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-23T22:23:42+00:00",
+ "updated": "2026-12-24T16:24:08+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-24",
+   "player": "Edward",
+   "role": "Head Coach",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2136114688433803393",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "player": "Adam",
@@ -1597,30 +1615,6 @@
      "sheep": false
     }
    ]
-  },
-  {
-   "date": "2026-11-09",
-   "player": "Mac",
-   "role": "Head of Coaching Development",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
   }
  ],
  "rumors": [
@@ -3169,6 +3163,13 @@
   }
  },
  "posts": {
+  "https://x.com/ShiftersGG/status/2136114688433803393": {
+   "author": "Shifters",
+   "handle": "ShiftersGG",
+   "text": "A legend of the game, ready to lead a new generation.\n\nWelcome to SHIFTERS, Edward, our new Head Coach! 💜",
+   "media": true,
+   "when": "December 24, 2026"
+  },
   "https://x.com/ShiftersGG/status/2135798955669680138": {
    "author": "Shifters",
    "handle": "ShiftersGG",
