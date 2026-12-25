@@ -1,8 +1,66 @@
 {
- "updated": "2026-12-25T00:40:32+00:00",
+ "updated": "2026-12-25T16:24:26+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
+  {
+   "date": "2026-12-25",
+   "player": "Zest",
+   "role": "Top",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "NAVI",
+   "teamName": "Natus Vincere",
+   "src": [
+    {
+     "url": "https://navi.gg/en/publications/navi-lol-roster-2027",
+     "label": "NAVI LoL roster for the upcoming season",
+     "domain": "navi.gg",
+     "sheep": false
+    }
+   ],
+   "from": "LØS"
+  },
+  {
+   "date": "2026-12-25",
+   "player": "Karis",
+   "role": "Mid",
+   "staff": false,
+   "status": "",
+   "kind": "join",
+   "team": "NAVI",
+   "teamName": "Natus Vincere",
+   "src": [
+    {
+     "url": "https://navi.gg/en/publications/navi-lol-roster-2027",
+     "label": "NAVI LoL roster for the upcoming season",
+     "domain": "navi.gg",
+     "sheep": false
+    }
+   ],
+   "from": "Team WE"
+  },
+  {
+   "date": "2026-12-25",
+   "player": "Supa",
+   "role": "Bot",
+   "staff": false,
+   "status": "",
+   "kind": "move",
+   "team": "NAVI",
+   "teamName": "Natus Vincere",
+   "src": [
+    {
+     "url": "https://navi.gg/en/publications/navi-lol-roster-2027",
+     "label": "NAVI LoL roster for the upcoming season",
+     "domain": "navi.gg",
+     "sheep": false
+    }
+   ],
+   "from": "Movistar KOI",
+   "fromTeam": "MKOI"
+  },
   {
    "date": "2026-12-24",
    "player": "Edward",
@@ -1364,24 +1422,6 @@
   },
   {
    "date": "2026-11-17",
-   "player": "Supa",
-   "role": "Bot",
-   "staff": false,
-   "status": "",
-   "kind": "leave",
-   "team": "MKOI",
-   "teamName": "Movistar KOI",
-   "src": [
-    {
-     "url": "https://x.com/MovistarKOILoL/status/2122695200619254170",
-     "label": "Movistar KOI's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
    "player": "Maynter",
    "role": "Top",
    "staff": false,
@@ -1584,44 +1624,6 @@
      "sheep": false
     }
    ]
-  },
-  {
-   "date": "2026-11-13",
-   "player": "Noah",
-   "role": "Bot",
-   "staff": false,
-   "status": "inactive",
-   "kind": "leave",
-   "team": "GX",
-   "teamName": "GIANTX",
-   "src": [
-    {
-     "url": "https://x.com/GIANTXLeague/status/2121272083938255069",
-     "label": "GIANTX's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ],
-   "to": "BNK FEARX"
-  },
-  {
-   "date": "2026-11-11",
-   "player": "Kamikaze",
-   "role": "Strategic Coach",
-   "staff": true,
-   "status": "",
-   "kind": "join",
-   "team": "TH",
-   "teamName": "Team Heretics",
-   "src": [
-    {
-     "url": "https://x.com/HereticsLEC/status/2120560781372670107",
-     "label": "Team Heretics' X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ],
-   "from": "Team Heretics Academy"
   }
  ],
  "rumors": [
@@ -3408,13 +3410,6 @@
    "media": false,
    "when": "November 18, 2026"
   },
-  "https://x.com/MovistarKOILoL/status/2122695200619254170": {
-   "author": "Movistar KOI League of Legends",
-   "handle": "MovistarKOILoL",
-   "text": "Casi toda una carrera junto a nosotros, compartiendo equipo, ilusiones y celebraciones.\n\nHa sido un honor verte competir con nuestros colores. Eres parte de la historia de este club.\n\nGracias por todo, Supa. Mucha suerte en lo que venga, esta siempre será tu casa.",
-   "media": true,
-   "when": "November 17, 2026"
-  },
   "https://x.com/NAVILeague/status/2122721431242813879": {
    "author": "NAVI LOL",
    "handle": "NAVILeague",
@@ -3463,13 +3458,6 @@
    "text": "Almost two years together. That's no small thing in esports 💙\n\nFrom one year to the next, we kept raising the bar and came closer than ever to breaking into the Top 3.\n\nToday, we say goodbye to Jun, Lot, Noah and Isma.\n\nWe wish you all the best.",
    "media": true,
    "when": "November 13, 2026"
-  },
-  "https://x.com/HereticsLEC/status/2120560781372670107": {
-   "author": "Heretics LEC",
-   "handle": "HereticsLEC",
-   "text": "Welcome to the big stage, @Kamikaze_lol 🤍\n\nAfter two years of hard work and growth within our Academy structure, we are proud to announce Kami's well-deserved promotion to the LEC squad as our new Strategic Coach.#VamosHeretics",
-   "media": true,
-   "when": "November 11, 2026"
   },
   "https://x.com/rostermania_lol/status/2120159939616268509": {
    "author": "Rostermania",
