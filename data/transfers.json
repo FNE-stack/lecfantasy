@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:24:08+00:00",
+ "updated": "2026-12-25T00:40:32+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -18,8 +18,39 @@
      "label": "Shifters' X Post",
      "domain": "x.com",
      "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2136159924728271286",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "player": "Karot",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "join",
+   "team": "SHFT",
+   "teamName": "Shifters",
+   "src": [
+    {
+     "url": "https://x.com/ShiftersGG/status/2136114688433803393",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    },
+    {
+     "url": "https://x.com/ShiftersGG/status/2136159924728271286",
+     "label": "Shifters' X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ],
+   "from": "Galions"
   },
   {
    "date": "2026-12-23",
@@ -1591,30 +1622,6 @@
     }
    ],
    "from": "Team Heretics Academy"
-  },
-  {
-   "date": "2026-11-09",
-   "player": "Arvindir",
-   "role": "Strategic Coach",
-   "staff": true,
-   "status": "",
-   "kind": "leave",
-   "team": "VIT",
-   "teamName": "Team Vitality",
-   "src": [
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840932195426659",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    },
-    {
-     "url": "https://x.com/TeamVitalityLOL/status/2119840935190131188",
-     "label": "Team Vitality's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
   }
  ],
  "rumors": [
@@ -3463,13 +3470,6 @@
    "text": "Welcome to the big stage, @Kamikaze_lol 🤍\n\nAfter two years of hard work and growth within our Academy structure, we are proud to announce Kami's well-deserved promotion to the LEC squad as our new Strategic Coach.#VamosHeretics",
    "media": true,
    "when": "November 11, 2026"
-  },
-  "https://x.com/TeamVitalityLOL/status/2119840932195426659": {
-   "author": "Team Vitality League",
-   "handle": "TeamVitalityLOL",
-   "text": "Today we part ways with @MadLadPad and Arvindir.\n\nThank you Pad for your years at Vitality, and the efforts and hard work you’ve put in day after day. We’re grateful to have been with you, as our head coach, to our first international since 2018 💛\n\nThank you Arvindir for your…",
-   "media": true,
-   "when": "November 9, 2026"
   },
   "https://x.com/rostermania_lol/status/2120159939616268509": {
    "author": "Rostermania",
