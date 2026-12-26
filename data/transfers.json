@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:24:26+00:00",
+ "updated": "2026-12-26T02:25:27+00:00",
  "source": "Leaguepedia",
  "sourceUrl": "https://lol.fandom.com/wiki/Portal:Transfers",
  "items": [
@@ -14,9 +14,9 @@
    "teamName": "Natus Vincere",
    "src": [
     {
-     "url": "https://navi.gg/en/publications/navi-lol-roster-2027",
-     "label": "NAVI LoL roster for the upcoming season",
-     "domain": "navi.gg",
+     "url": "https://x.com/NAVILeague/status/2136480209801236965",
+     "label": "Natus Vincere's X Post",
+     "domain": "x.com",
      "sheep": false
     }
    ],
@@ -33,9 +33,9 @@
    "teamName": "Natus Vincere",
    "src": [
     {
-     "url": "https://navi.gg/en/publications/navi-lol-roster-2027",
-     "label": "NAVI LoL roster for the upcoming season",
-     "domain": "navi.gg",
+     "url": "https://x.com/NAVILeague/status/2136480209801236965",
+     "label": "Natus Vincere's X Post",
+     "domain": "x.com",
      "sheep": false
     }
    ],
@@ -52,14 +52,32 @@
    "teamName": "Natus Vincere",
    "src": [
     {
-     "url": "https://navi.gg/en/publications/navi-lol-roster-2027",
-     "label": "NAVI LoL roster for the upcoming season",
-     "domain": "navi.gg",
+     "url": "https://x.com/NAVILeague/status/2136480209801236965",
+     "label": "Natus Vincere's X Post",
+     "domain": "x.com",
      "sheep": false
     }
    ],
    "from": "Movistar KOI",
    "fromTeam": "MKOI"
+  },
+  {
+   "date": "2026-12-25",
+   "player": "GotoOne",
+   "role": "Assistant Coach",
+   "staff": true,
+   "status": "",
+   "kind": "leave",
+   "team": "NAVI",
+   "teamName": "Natus Vincere",
+   "src": [
+    {
+     "url": "https://x.com/NAVILeague/status/2136480209801236965",
+     "label": "Natus Vincere's X Post",
+     "domain": "x.com",
+     "sheep": false
+    }
+   ]
   },
   {
    "date": "2026-12-24",
@@ -1595,24 +1613,6 @@
    "role": "Jungle",
    "staff": false,
    "status": "",
-   "kind": "leave",
-   "team": "GX",
-   "teamName": "GIANTX",
-   "src": [
-    {
-     "url": "https://x.com/GIANTXLeague/status/2121272083938255069",
-     "label": "GIANTX's X Post",
-     "domain": "x.com",
-     "sheep": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "player": "Lot",
-   "role": "Top",
-   "staff": false,
-   "status": "inactive",
    "kind": "leave",
    "team": "GX",
    "teamName": "GIANTX",
@@ -3172,6 +3172,13 @@
   }
  },
  "posts": {
+  "https://x.com/NAVILeague/status/2136480209801236965": {
+   "author": "NAVI LOL",
+   "handle": "NAVILeague",
+   "text": "Introducing NAVI LOL 2027 🧙@Zestlol03 @Rhilechlol @Karis_lol @Supa_LoL @Paruslol \n\nRead more 👇https://t.co/60sAvD46EY",
+   "media": false,
+   "when": "December 25, 2026"
+  },
   "https://x.com/ShiftersGG/status/2136114688433803393": {
    "author": "Shifters",
    "handle": "ShiftersGG",
