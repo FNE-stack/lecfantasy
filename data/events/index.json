@@ -1,5 +1,5 @@
 {
- "season": 2026,
+ "season": 2027,
  "events": [
   {
    "slug": "first_stand_2026",
@@ -33,6 +33,15 @@
    "ready": true,
    "teams": 19,
    "done": true
+  },
+  {
+   "slug": "first_stand_2027",
+   "league": "first_stand",
+   "name": "First Stand",
+   "start": "2027-03-31",
+   "end": "2027-04-11",
+   "logo": "https://static.lolesports.com/leagues/1740042025201_RG_LOL_FIRST_STAND_LOGO_VOLT_ALPHA.png",
+   "ready": false
   }
  ]
 }
